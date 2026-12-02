@@ -4,6 +4,17 @@ What changed in each release. Format: [Keep a Changelog](https://keepachangelog.
 
 ## [Unreleased]
 
+### Changed
+
+- **National authorities rechecked on 2 December 2026.** Italy's Law 132/2025 read in the Gazzetta Ufficiale
+  (original text): ACN market surveillance and single point of contact, AgID notifying authority, the employer's duty
+  to inform workers of AI use (art. 11), the observatory on AI at work (art. 12); the row moves from Secondary to
+  Verified. Spain: the Cortes were dissolved on 5 October 2026 (Real Decreto 806/2026) and the AI governance bill
+  lapsed. France, Austria and Belgium, never checked, now carry the Commission's list of 25 November 2026 (DGCCRF
+  pending for France, no one for Austria or Belgium) and secondary sources; the Netherlands keep their draft.
+  Verification register: N-AI5 rewritten, N-AI7 and N-AI8 added; report section 11 says which countries have
+  designated no one.
+
 ### Added
 
 - **The classification put to the test** (report section 8, `src/guideline_cases.py`, `data/guideline_cases.csv`):
