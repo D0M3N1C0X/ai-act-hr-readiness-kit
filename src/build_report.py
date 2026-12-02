@@ -392,7 +392,6 @@ def write() -> dict:
     add("")
 
     na = pd.read_csv(DATA / "national_authorities.csv", keep_default_na=False)
-    ok = na[na["status"] == "Verified"]
     add("## 11. Who supervises, country by country")
     add("")
     add("Each Member State names the authorities that enforce the AI Act (Art. 70) and can add its own rules on AI "
@@ -403,14 +402,16 @@ def write() -> dict:
                  [[COUNTRY_NAMES.get(r.country, r.country), r.authority, r.national_ai_law or "-", r.in_force or "-",
                    r.for_an_hr_employer or "-", r.status] for r in na.itertuples()], "llllll"))
     add("")
-    add(f"- **{len(ok)} of {len(na)} countries are verified in the original text.** Ireland gives HR systems to the "
-        "body that already hears employment complaints, the Workplace Relations Commission, which also enforces "
-        "the ban on emotion recognition at work; Germany and Poland put them under one general authority.")
-    add("- **Italy is the gap that matters most here, and it is a gap in this session, not in the law.** Law "
-        "132/2025 is in force, but Normattiva and the Gazzetta Ufficiale refused the connection from this "
-        "environment, so its articles on work are taken from secondary sources and marked to verify.")
-    add("- **The Netherlands has a draft; France, Austria and Belgium were not checked.** The register's rules on "
-        "telling the workers in those countries do not depend on who supervises the AI Act.")
+    verified = na[na["status"].str.split(" ·").str[0] == "Verified"]   # Spain: its agency statute only
+    add(f"- **{len(verified)} of {len(na)} countries are verified in the original text.** Ireland gives HR systems "
+        "to the body that already hears employment complaints, the Workplace Relations Commission, which also "
+        "enforces the ban on emotion recognition at work; Germany and Poland put them under one general authority; "
+        "Italy gives market surveillance to ACN and adds a duty of its own: the employer tells the worker that AI is "
+        "used (Law 132/2025, art. 11), which the register's Italian notice already covers.")
+    add("- **France, the Netherlands, Austria and Belgium have designated no one yet,** and Spain only its agency's "
+        "statute: its governance bill lapsed when the Cortes were dissolved in October 2026. The Commission's list "
+        "shows France, the Netherlands and Spain with a contact point still pending, Austria and Belgium with none. "
+        "The register's rules on telling the workers do not depend on who supervises the AI Act.")
     add("")
 
     add("## 12. The next 90 days")
