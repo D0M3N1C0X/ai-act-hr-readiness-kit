@@ -9,6 +9,7 @@ import pandas as pd
 
 from config import (
     CHOICES,
+    COMMERCIAL_EMPLOYER,
     COUNTRIES,
     DEPARTMENTS,
     DEPLOYER,
@@ -20,7 +21,6 @@ from config import (
     LITERACY,
     MINIMAL,
     OBLIGATIONS,
-    PRIVATE,
     PROHIBITED,
     PUBLIC_BODY,
     SYSTEMS,
@@ -111,7 +111,7 @@ def applies(condition: str, s: dict, cls: str, deployer: str = DEPLOYER) -> bool
         "high-risk and decides": high and s["decides_about_people"] == YES,
         "high-risk in-house": high and s["supplier"] == "In-house",
         "derogation": cls == DEROGATION,
-        "high-risk and public": high and deployer != PRIVATE,
+        "high-risk and public": high and deployer != COMMERCIAL_EMPLOYER,
         "high-risk and public body": high and deployer == PUBLIC_BODY,
         "high-risk on the market": high and s["on_market_before"] == YES,
         "high-risk or monitors": cls != PROHIBITED and (high or s["monitors_workers"] == YES),
