@@ -49,6 +49,7 @@ Netherlands, Ireland, Austria or Belgium too.
 | **94 questions for the suppliers**, most of them for the six bought high-risk systems: the Article 13 instructions for use, accuracy by group, logs, and a warning before the design change that would end the Article 111(2) grace period. | **28 AI literacy modules to run** across the systems, from basics for every user to oversight training for the named overseers; the record shows the measures taken, as the Omnibus wording asks, not a level reached. |
 | **The classification was tested against the Commission's own examples.** On the 21 workplace cases of emotion recognition in its guidelines on prohibited practices, the kit's first questions, read literally, agreed on 13: they banned emotion read from text or from customers and allowed wellbeing and stress monitoring. The questions now follow the guidelines. | **The interview scheduler is the one fragile class**: it rests on three answers (its Annex III area, its Article 6(3) condition and whether it profiles anyone), so its Article 6(4) assessment is the one to document. |
 | **Who supervises depends on the country.** Ireland gives HR's AI systems to the Workplace Relations Commission, Germany and Poland to one general authority (Bundesnetzagentur, the new AI Commission); Italy gives market surveillance to ACN and adds a duty of its own to tell workers AI is used (Law 132/2025, art. 11). Verified at the source for 4 of 9 countries; France, the Netherlands, Austria and Belgium have designated no one yet. | **The pay review recommender cannot close the pay gaps on its own.** Run on the pay transparency kit's payroll with a 3% budget, merit designs move the group gap by 0.1 points at most; setting €1.91 million of the same budget aside first for the flagged categories clears all 12 and brings the gap from 17.6% to 15.5%. |
+| **The real deadline is the next release.** Of 11 changes in the 2027-2028 release plan, 5 end a system's grace period (a significant change is a substantial modification in substance: recital 177, Art. 3(23)), the first on 10 January 2028; in 3 HR's own change makes the employer the provider (Art. 25(1)). A supplier's roadmap is a compliance document. | **[One-page brief for the board (PDF)](deliverables/brief.pdf)**: five decisions, from stopping the interview pilot to a change gate on every release, with the figures behind each. |
 | **No fundamental rights impact assessment is owed**: Article 27 binds public bodies and public-service providers, not a private employer. The kit drafts one for each of the 7 high-risk systems anyway, cross-referred to the DPIA as the Omnibus now allows (Art. 27(4)). | **A public employer running the same register** owes the assessment for every high-risk system, registers each use in the EU database (Art. 26(8)) and has until 2 August 2030 at the latest for systems already in use (Art. 111(2)). |
 
 ## Check your own systems
@@ -67,13 +68,26 @@ the computer.**
 | Deliverable | For | What is in it |
 |---|---|---|
 | [`ai_act_hr_register.xlsx`](deliverables/ai_act_hr_register.xlsx) | the HR, legal and data protection team | Fourteen sheets: the register with twenty-three answers per system and its class, the obligations each system triggers, the national rules on telling the workers, the questions for each supplier, the literacy modules, the fundamental rights impact assessment, a timeline, the Commission's 21 cases classified by the register, the in-house model's provider file, headcount, settings and a reconciliation sheet. **Every class, obligation, rule, question and module is a live formula**: change an answer, or the kind of employer, and the register follows. |
-| [`ai_act_readiness.md`](reports/ai_act_readiness.md) · [online](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/) | the HR director and the board | Answer first: the register, what applies when, the notices country by country, the boundary cases, the next 90 days. |
+| [`ai_act_readiness.md`](reports/ai_act_readiness.md) · [online](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/) | the HR director and the board | Answer first: the register, what applies when, the notices country by country, the boundary cases, when each system's grace period ends, the next 90 days. |
 | [Browser tool](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/) | the HR business partner, on the client's own systems | Guided questions or a file; class, obligations and notices per system; an Excel download. Runs in the page. |
 | [`supplier_questionnaire.md`](deliverables/supplier_questionnaire.md) | procurement and the system owners | The questions to send each system's supplier, with the article behind each, ready to send. |
 | [`ai_literacy_plan.md`](deliverables/ai_literacy_plan.md) | HR learning and development | Six modules, for whom, what they cover, which systems call for each, and the evidence to keep. |
 | [`fria_drafts.md`](deliverables/fria_drafts.md) | the DPO and HR | A fundamental rights impact assessment drafted for each high-risk system, pre-filled from the register and mapped to the DPIA. |
 | [`worker-information.md`](docs/worker-information.md) | HR business partners and employee relations | Who to tell, when and what, in Italy, Germany, Spain, Poland, France, the Netherlands, Ireland, Austria and Belgium, with a model notice for each (in Italian for Italy). |
+| [One-page brief](deliverables/brief.pdf) | the HR director and the board | Five decisions on one A4 page, built from the register, so it cannot disagree with the report. |
+| [`docs/playbook.md`](docs/playbook.md) · [`templates/`](templates/) | HR, employee relations, the DPO, system owners | The routine year round: calendar, reading the results, the board's questions, pitfalls; four forms in English and Italian (change assessment, human oversight, monitoring and incident log, explanation request). |
 | [`docs/method.md`](docs/method.md) · [`docs/verification.md`](docs/verification.md) | reviewers | The classification rules and the choices the text leaves open; the source and status of every legal statement. |
+
+## For the people who will use it
+
+| You are | Start with | Then |
+|---|---|---|
+| HR director or board member | the [brief](deliverables/brief.pdf) | the [report](reports/ai_act_readiness.md), answer first |
+| Employee relations | the [worker information pack](docs/worker-information.md), country by country | the register's Workers sheet |
+| DPO or legal | the [verification register](docs/verification.md): every statement, its source and status | the [FRIA drafts](deliverables/fria_drafts.md) and the [explanation reply](templates/en/explanation-request.md) |
+| HR systems owner | the [change assessment](templates/en/change-assessment.md) for every release | the [supplier questionnaire](deliverables/supplier_questionnaire.md) |
+| Overseers of a high-risk system | the [oversight assignment](templates/en/human-oversight-assignment.md) | the [monitoring log](templates/en/ai-incident-log.md) |
+| Italian-speaking teams | [templates/it/](templates/it/) | the Italian notice in the worker information pack |
 
 ## The judgement calls
 
@@ -132,6 +146,7 @@ pytest                       # includes the workbook calculated in pure Python
 ├── data/guideline_cases.csv     the Commission's 21 workplace cases of emotion recognition, with paragraph and verdict
 ├── data/provider_file_s07.csv   the in-house model's provider duties, with the evidence and what is missing
 ├── data/national_authorities.csv  who supervises the AI Act and the national AI acts, nine countries, with status
+├── data/change_log.csv          the 2027-2028 release plan (invented), read by change_control.py
 ├── data/source/headcount.csv    workers by employer and department (pay-transparency-readiness-kit)
 ├── src/
 │   ├── config.py                dates, obligations, national rules, supplier questions, literacy
@@ -140,16 +155,20 @@ pytest                       # includes the workbook calculated in pure Python
 │   ├── guideline_cases.py       the classification against the Commission's examples, and its fragility
 │   ├── provider_file.py         the in-house model's provider file, checked against hr-people-analytics
 │   ├── pay_review.py            the pay review recommender run on the pay transparency kit's payroll
+│   ├── change_control.py        when each system's grace period ends, and who becomes provider
+│   ├── build_brief.py           the one-page brief
 │   ├── build_workbook.py        the Excel register and its reconciliation sheet
 │   ├── check_workbook.py        proves the formulas reproduce Python
 │   ├── build_report.py          the report and its page
 │   ├── build_deliverables.py    supplier questionnaire, literacy plan, FRIA drafts
 │   ├── build_web.py             the tool's inputs and the cases its JavaScript is checked on
 │   └── run_all.py               the whole pipeline
-├── deliverables/                the workbook and the three working documents
-├── reports/                     the report and its HTML page
+├── deliverables/                the workbook, the three working documents and the one-page brief
+├── reports/                     the report, its HTML page and change_control.csv
+├── templates/                   four forms, English and Italian
+├── tools/render_brief.py        renders the brief to one A4 page (needs Playwright)
 ├── web/                         the browser tool (engine.js mirrors register.py)
-└── docs/                        method, verification register, worker information pack
+└── docs/                        method, playbook, verification register, worker information pack
 ```
 
 </details>

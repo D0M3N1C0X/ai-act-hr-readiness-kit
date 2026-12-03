@@ -5,6 +5,7 @@ Every number in the text comes from src/register.py, the same functions the work
 """
 import pandas as pd
 
+import change_control
 import guideline_cases
 import pay_review
 import provider_file
@@ -71,6 +72,10 @@ def write() -> dict:
     provider = r[r["role"] == "Provider and deployer"].iloc[0]
     rule = {k: n for k, n in s["worker_rules"].items()}
     obl = s["obligations"]
+    cc = change_control.assess(r=r)
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    change_control.write_csv(cc, REPORTS / "change_control.csv")
+    ks = change_control.summary(cc)
 
     L = []
     add = L.append
@@ -107,6 +112,10 @@ def write() -> dict:
         "(Art. 4, since February 2025, now worded as measures to take rather than a level to guarantee). Telling people "
         f"they are talking to an AI is the supplier's duty for {plural(obl['O03'], 'system', 'systems')} (Art. 50(1), "
         "since August 2026); the employer checks it is switched on.")
+    add(f"- **The real deadline is the next release.** Of {ks['changes']} changes planned for 2027-2028, "
+        f"{ks['pulled']} bring a system under the high-risk rules, the first on {day(ks['first'])}, and in "
+        f"{ks['become_provider']} HR's own change makes the employer the provider (Art. 25(1)); one supplier feature "
+        "would be prohibited emotion recognition (section 12).")
     add(f"- **Telling the workers is already national law, whatever the AI Act's timetable.** In Germany the works "
         f"council has to be informed about {rule['W-DE1']} systems and agree to at least {rule['W-DE2']} before they "
         f"are used; in Spain it is owed the parameters of {rule['W-ES1']}; in Italy "
@@ -414,7 +423,48 @@ def write() -> dict:
         "The register's rules on telling the workers do not depend on who supervises the AI Act.")
     add("")
 
-    add("## 12. The next 90 days")
+    add("## 12. When the grace period ends")
+    add("")
+    add(f"All {WORDS[ks['high_risk_now']]} high-risk systems were on the market before {day(D_ANNEX_III)}, so the "
+        "high-risk rules reach each one only with its first significant design change from that date (Art. 111(2), "
+        "as replaced by Reg. 2026/1744). Recital 177 makes a significant change \"equivalent in substance\" to a "
+        "substantial modification: a change not foreseen in the initial conformity assessment that affects "
+        "compliance with the requirements or modifies the intended purpose (Art. 3(23)). A new software "
+        "architecture is the Regulation's own example (recital 128); retraining within what the provider "
+        "pre-determined is not one (Art. 43(4)). The same change can make the employer the provider "
+        f"(Art. 25(1)(b)-(c)). Read against the {ks['changes']} changes in the release plan for 2027-2028:")
+    add("")
+    add(md_table(["Change", "System", "Planned", "By", "Under the high-risk rules?", "From", "Employer becomes provider"],
+                 [[f"{x.change_id}: {x.change}", f"{x.system_id} {lower(x.system)}", day(x.planned), x.made_by,
+                   x.under_rules, day(x["from"]) if x["from"] else "-", x.employer_provider]
+                  for _, x in cc.iterrows()], "lllllll"))
+    add("")
+    first = cc[cc["from"] == ks["first"]].iloc[0]
+    early = cc[cc["under_rules"].str.startswith("No: made before")]
+    add(f"- **{count(ks['pulled'])} of the {ks['changes']} planned changes bring a system under the high-risk rules,** "
+        f"the first on {day(ks['first'])} ({first.change_id}, {lower(first.system)}); {ks['likely']} of them depend "
+        "on whether new input data affect compliance, which the provider has to show before release, not after.")
+    add(f"- **In {ks['become_provider']} the employer itself becomes the provider,** because HR makes the change: a "
+        "new purpose for the pay review scores, a supplier's model retrained on its own data, a learning tool put to "
+        "promotion decisions. Each brings the provider's file of section 9: quality management, technical "
+        "documentation, conformity assessment, registration (Art. 16). None of them is a procurement decision, so "
+        "procurement will not catch them.")
+    if len(early):
+        e = early.iloc[0]
+        add(f"- **Timing decides, not substance.** {e.change_id}, a new architecture for the "
+            f"{lower(e.system)}, ships on {day(e.planned)}: before the date, so the grace period continues. The same "
+            "release six months later would end it. A supplier's roadmap is a compliance document.")
+    add(f"- **{count(ks['prohibited'])} change is banned outright,** whatever the timetable: sentiment scoring of "
+        "agents' voices is emotion recognition at work (Art. 5(1)(f)). Turn the feature off before it reaches the "
+        "tenant.")
+    add("- **Configuration, maintenance and roll-outs do not end the grace period,** but a roll-out to a new country "
+        "brings that country's rules on telling the workers (section 3).")
+    add("- *The release plan is invented; the readings are in `src/change_control.py` with their basis, and "
+        "`reports/change_control.csv` has every row. A legacy system has no initial conformity assessment, so "
+        "\"foreseen\" is read against the provider's documented change plan: an interpretation.*")
+    add("")
+
+    add("## 13. The next 90 days")
     add("")
     add(f"1. **Stop the {lower(banned['system'])} pilot** in Barcelona, delete the scores, and tell the supplier and "
         "the candidates assessed.")
@@ -430,9 +480,11 @@ def write() -> dict:
     add(f"6. **Send the supplier questionnaire**: {sum(q.values())} questions, starting with the instructions for use "
         "and the information the data protection impact assessments need; name an overseer per high-risk system.")
     add("7. **Complete the draft fundamental rights assessments** with the DPO, cross-referring to the DPIAs.")
+    add("8. **Put a change gate in the release process**: every supplier release note and every HR change to a "
+        "high-risk system read against Art. 3(23) and 25(1) before it goes live (section 12).")
     add("")
 
-    add("## 13. Method, sources and limits")
+    add("## 14. Method, sources and limits")
     add("")
     add("- **Two engines, one answer.** Every class, role and obligation is computed in Python and again by live "
         "formulas in [the register workbook](../deliverables/ai_act_hr_register.xlsx); its Reconciliation sheet "

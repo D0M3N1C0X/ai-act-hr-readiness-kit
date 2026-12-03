@@ -4,6 +4,24 @@ What changed in each release. Format: [Keep a Changelog](https://keepachangelog.
 
 ## [Unreleased]
 
+### Added
+
+- **When the grace period ends** (report section 12, `src/change_control.py`, `data/change_log.csv`,
+  `reports/change_control.csv`). Every high-risk system in the register was on the market before 2 December 2027,
+  so it comes under Chapter III with its first significant design change from that date (Art. 111(2) as replaced).
+  Each change in an invented 2027-2028 release plan is read against Art. 3(23), recitals 128 and 177, Art. 43(4),
+  25(1) and 5(1)(f): 5 of 11 end a grace period, the first on 10 January 2028; in 3 HR's own change makes the
+  employer the provider; one supplier feature would be prohibited emotion recognition; one architecture change
+  ships before the date and leaves the grace period running. Register rows K01-K09, read in the Official Journal
+  texts on 3 December 2026; the Omnibus does not amend Art. 3(23), 25(1) or 43(4).
+- **Rechecked on 3 December 2026:** the Commission's Art. 6 classification guidelines are still a draft; Art. 111(4)
+  (generative content marking by 2 December 2026) noted as the writing assistant supplier's duty.
+- **For the people who use it:** [docs/playbook.md](docs/playbook.md) (calendar, reading the results, the board's
+  questions, pitfalls), a method section for the change gate, four forms in English and Italian in
+  [templates/](templates/) (change assessment, human oversight assignment, monitoring and incident log,
+  explanation request), and a [one-page brief](deliverables/brief.pdf) built from the register, checked by tests
+  to fit one A4 page. Report sections renumbered: The next 90 days is 13, Method 14.
+
 ### Changed
 
 - **National authorities rechecked on 2 December 2026.** Italy's Law 132/2025 read in the Gazzetta Ufficiale

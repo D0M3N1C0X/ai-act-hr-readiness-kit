@@ -12,6 +12,7 @@
 - **Seven systems are high-risk**: CV screening and ranking, targeted job advertising, customer service performance analytics, shift scheduling optimiser, attrition-risk model, pay review recommender, internal mobility matching. The high-risk duties apply from 2 December 2027, 404 days from this assessment, after the Digital Omnibus moved them from 2 August 2026. A system whose type and model was already on the market by then falls under them only when its design changes significantly (Art. 111(2), as amended); all seven are in that position. Cloud HR software changes often, so the safe plan is December 2027.
 - **The attrition-risk model makes the employer a provider.** HR analytics put it into service for the employer's own use, so the employer carries the provider's duties as well as the user's: quality management, technical documentation, conformity assessment and registration (Art. 3(3) and 16). It is the heaviest single item in the register.
 - **One duty already applies to every system in use.** AI literacy for the staff who use 11 systems (Art. 4, since February 2025, now worded as measures to take rather than a level to guarantee). Telling people they are talking to an AI is the supplier's duty for 2 systems (Art. 50(1), since August 2026); the employer checks it is switched on.
+- **The real deadline is the next release.** Of 11 changes planned for 2027-2028, 5 bring a system under the high-risk rules, the first on 10 January 2028, and in 3 HR's own change makes the employer the provider (Art. 25(1)); one supplier feature would be prohibited emotion recognition (section 12).
 - **Telling the workers is already national law, whatever the AI Act's timetable.** In Germany the works council has to be informed about 11 systems and agree to at least 5 before they are used; in Spain it is owed the parameters of 7; in Italy 1 fully automated system needs a written notice to each worker and the unions, and 1 monitoring tool needs a union agreement; in Poland 1 monitoring tool needs two weeks' notice.
 
 ## 1. The register
@@ -255,7 +256,32 @@ Each Member State names the authorities that enforce the AI Act (Art. 70) and ca
 - **4 of 9 countries are verified in the original text.** Ireland gives HR systems to the body that already hears employment complaints, the Workplace Relations Commission, which also enforces the ban on emotion recognition at work; Germany and Poland put them under one general authority; Italy gives market surveillance to ACN and adds a duty of its own: the employer tells the worker that AI is used (Law 132/2025, art. 11), which the register's Italian notice already covers.
 - **France, the Netherlands, Austria and Belgium have designated no one yet,** and Spain only its agency's statute: its governance bill lapsed when the Cortes were dissolved in October 2026. The Commission's list shows France, the Netherlands and Spain with a contact point still pending, Austria and Belgium with none. The register's rules on telling the workers do not depend on who supervises the AI Act.
 
-## 12. The next 90 days
+## 12. When the grace period ends
+
+All seven high-risk systems were on the market before 2 December 2027, so the high-risk rules reach each one only with its first significant design change from that date (Art. 111(2), as replaced by Reg. 2026/1744). Recital 177 makes a significant change "equivalent in substance" to a substantial modification: a change not foreseen in the initial conformity assessment that affects compliance with the requirements or modifies the intended purpose (Art. 3(23)). A new software architecture is the Regulation's own example (recital 128); retraining within what the provider pre-determined is not one (Art. 43(4)). The same change can make the employer the provider (Art. 25(1)(b)-(c)). Read against the 11 changes in the release plan for 2027-2028:
+
+| Change | System | Planned | By | Under the high-risk rules? | From | Employer becomes provider |
+|---|---|---|---|---|---|---|
+| C01: The supplier replaces its ranking model with a new architecture in its June release | S01 CV screening and ranking | 15 June 2027 | Supplier | No: made before 2 December 2027, the grace period continues | - | No |
+| C02: Quarterly retraining on fresh data within the change plan the supplier documented | S01 CV screening and ranking | 1 March 2028 | Supplier | No: the grace period continues | - | No |
+| C03: The job board adds lookalike audiences built from data it did not use before | S02 targeted job advertising | 15 January 2028 | Supplier | Likely: assess before release | 15 January 2028 | No |
+| C04: Customer service performance analytics rolled out to the Kraków team unchanged | S05 customer service performance analytics | 1 September 2027 | Employer | No: the grace period continues | - | No |
+| C05: The supplier offers sentiment scoring of agents' voices on calls | S05 customer service performance analytics | 1 May 2028 | Supplier | Prohibited from day one | 1 May 2028 | No |
+| C06: The employer changes shift-rule thresholds within the supplier's instructions for use | S06 shift scheduling optimiser | 1 February 2028 | Employer | No: the grace period continues | - | No |
+| C07: Version 1.1 of the attrition model adds country of work to fix the Germany over-read | S07 attrition-risk model | 10 January 2028 | Employer | Likely: assess before release | 10 January 2028 | Already |
+| C08: Bug fixes and a new interface in the pay review tool | S08 pay review recommender | 20 November 2027 | Supplier | No: the grace period continues | - | No |
+| C09: HR starts using the pay review scores to shortlist people for promotion | S08 pay review recommender | 1 April 2028 | Employer | Yes | 1 April 2028 | Yes |
+| C10: HR fine-tunes the supplier's matching model on its own career data | S12 internal mobility matching | 1 June 2028 | Employer | Yes | 1 June 2028 | Yes |
+| C11: Learning recommendations repurposed to rank employees for promotion | S10 learning recommendations | 1 September 2028 | Employer | Yes | 1 September 2028 | Yes |
+
+- **Five of the 11 planned changes bring a system under the high-risk rules,** the first on 10 January 2028 (C07, attrition-risk model); 2 of them depend on whether new input data affect compliance, which the provider has to show before release, not after.
+- **In 3 the employer itself becomes the provider,** because HR makes the change: a new purpose for the pay review scores, a supplier's model retrained on its own data, a learning tool put to promotion decisions. Each brings the provider's file of section 9: quality management, technical documentation, conformity assessment, registration (Art. 16). None of them is a procurement decision, so procurement will not catch them.
+- **Timing decides, not substance.** C01, a new architecture for the CV screening and ranking, ships on 15 June 2027: before the date, so the grace period continues. The same release six months later would end it. A supplier's roadmap is a compliance document.
+- **One change is banned outright,** whatever the timetable: sentiment scoring of agents' voices is emotion recognition at work (Art. 5(1)(f)). Turn the feature off before it reaches the tenant.
+- **Configuration, maintenance and roll-outs do not end the grace period,** but a roll-out to a new country brings that country's rules on telling the workers (section 3).
+- *The release plan is invented; the readings are in `src/change_control.py` with their basis, and `reports/change_control.csv` has every row. A legacy system has no initial conformity assessment, so "foreseen" is read against the provider's documented change plan: an interpretation.*
+
+## 13. The next 90 days
 
 1. **Stop the video interview analysis pilot** in Barcelona, delete the scores, and tell the supplier and the candidates assessed.
 2. **Decide the attrition-risk model's future**: keep it and build the provider's file, buy a supplier's equivalent, or narrow it to a team-level view that profiles no one; if it stays, the missing items of its provider's file come before version 1.1 (section 9).
@@ -264,8 +290,9 @@ Each Member State names the authorities that enforce the AI Act (Art. 70) and ca
 5. **Put AI literacy on record**: run the 28 module-system pairs of the literacy plan and keep who took which, when, with what material.
 6. **Send the supplier questionnaire**: 94 questions, starting with the instructions for use and the information the data protection impact assessments need; name an overseer per high-risk system.
 7. **Complete the draft fundamental rights assessments** with the DPO, cross-referring to the DPIAs.
+8. **Put a change gate in the release process**: every supplier release note and every HR change to a high-risk system read against Art. 3(23) and 25(1) before it goes live (section 12).
 
-## 13. Method, sources and limits
+## 14. Method, sources and limits
 
 - **Two engines, one answer.** Every class, role and obligation is computed in Python and again by live formulas in [the register workbook](../deliverables/ai_act_hr_register.xlsx); its Reconciliation sheet checks each pair, and CI recalculates the workbook with LibreOffice.
 - **Law read in the original.** The AI Act and the Digital Omnibus in the Official Journal; the Italian, German and Spanish rules on the official legal databases; the Dutch and Austrian ones through their governments' open-data services, the French on the Ministry of Labour's official code, the Irish in the Irish Statute Book and the Belgian agreements on the National Labour Council's site; the Polish ones through secondary sources. Each statement has its status in [docs/verification.md](../docs/verification.md).
