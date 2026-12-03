@@ -26,7 +26,6 @@ import register
 from config import (
     ASSESSMENT_DATE,
     CLASSES,
-    COMMERCIAL_EMPLOYER,
     COUNTRIES,
     COUNTRY_NAMES,
     D_ANNEX_III,
@@ -45,6 +44,7 @@ from config import (
     MINIMAL,
     NOT_APPLICABLE,
     OBLIGATIONS,
+    PRIVATE,
     PROHIBITED,
     PUBLIC_BODY,
     SOURCE_COMMIT,
@@ -295,7 +295,7 @@ class Model:
             "high-risk and decides": f'AND({high},{C["decides_about_people"]}="Yes")',
             "high-risk in-house": f'AND({high},{C["supplier"]}="In-house")',
             "derogation": f'{cls}="{DEROGATION}"',
-            "high-risk and public": f'AND({high},{self.refs["deployer"]}<>"{COMMERCIAL_EMPLOYER}")',
+            "high-risk and public": f'AND({high},{self.refs["deployer"]}<>"{PRIVATE}")',
             "high-risk and public body": f'AND({high},{self.refs["deployer"]}="{PUBLIC_BODY}")',
             "high-risk on the market": f'AND({high},{C["on_market_before"]}="Yes")',
             "high-risk or monitors": f'AND({cls}<>"{PROHIBITED}",OR({high},{C["monitors_workers"]}="Yes"))',
@@ -431,8 +431,8 @@ class Model:
         put(ws, "B4", "This deployer", bold=True)
         put(ws, "C4", f"={self.refs['deployer']}", color=GREEN)
         put(ws, "B5", "Owed by this deployer", bold=True)
-        put(ws, "C5", f'=IF({self.refs["deployer"]}<>"{COMMERCIAL_EMPLOYER}","Yes","No")', bold=True)
-        self.check("FRIA", "Owed by this deployer", "Yes" if DEPLOYER != COMMERCIAL_EMPLOYER else "No", "FRIA!C5")
+        put(ws, "C5", f'=IF({self.refs["deployer"]}<>"{PRIVATE}","Yes","No")', bold=True)
+        self.check("FRIA", "Owed by this deployer", "Yes" if DEPLOYER != PRIVATE else "No", "FRIA!C5")
         header(ws, 7, ["ID", "AI system", "Class", "Owed (O14)", "Voluntary, recommended"], height=30)
         o14 = get_column_letter(4 + [o[0] for o in OBLIGATIONS].index("O14"))
         r0 = 8
@@ -443,10 +443,10 @@ class Model:
             put(ws, f"B{r}", f"=Register!B{src}", color=GREEN)
             put(ws, f"C{r}", f"={C['class']}", color=GREEN)
             put(ws, f"D{r}", f'=IF(Obligations!{o14}{orow}="Yes","Yes","")', color=GREEN, align="center")
-            put(ws, f"E{r}", f'=IF(AND({C["class"]}="{HIGH_RISK}",{self.refs["deployer"]}="{COMMERCIAL_EMPLOYER}"),"Yes","")',
+            put(ws, f"E{r}", f'=IF(AND({C["class"]}="{HIGH_RISK}",{self.refs["deployer"]}="{PRIVATE}"),"Yes","")',
                 align="center")
             high = self.python.loc[sid, "class"] == HIGH_RISK
-            self.check("FRIA", f"{sid}: voluntary assessment recommended", "Yes" if high and DEPLOYER == COMMERCIAL_EMPLOYER else "",
+            self.check("FRIA", f"{sid}: voluntary assessment recommended", "Yes" if high and DEPLOYER == PRIVATE else "",
                        f"FRIA!E{r}")
         last = r0 + len(self.systems) - 1
         put(ws, f"B{last + 1}", "Systems", bold=True)

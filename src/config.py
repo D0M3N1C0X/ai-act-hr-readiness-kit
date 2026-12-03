@@ -33,11 +33,11 @@ CHOICES = {"supplier": ["Vendor", "In-house"], "annex_iii": ["None", "4(a)", "4(
 # ---- Who the deployer is (Article 27(1), Article 26(8), Article 111(2)) ----------------------------------------------
 # One answer for the whole organisation. The dry run's employer is private, so the fundamental rights impact
 # assessment is not owed and the kit drafts a voluntary one (docs/fria.md).
-COMMERCIAL_EMPLOYER = "Private employer"
+PRIVATE = "Private employer"
 PUBLIC_BODY = "Public body"
 PUBLIC_SERVICE = "Private entity providing public services"
-DEPLOYER_TYPES = [COMMERCIAL_EMPLOYER, PUBLIC_BODY, PUBLIC_SERVICE]
-DEPLOYER = COMMERCIAL_EMPLOYER
+DEPLOYER_TYPES = [PRIVATE, PUBLIC_BODY, PUBLIC_SERVICE]
+DEPLOYER = PRIVATE
 
 # ---- Classification (Articles 5, 6 and 50) ----------------------------------------------------------------------
 PROHIBITED = "Prohibited"
