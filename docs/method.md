@@ -159,6 +159,30 @@ section of a GDPR Article 35(7) assessment that usually holds it, and to where t
 The mapping is the kit's reading. `deliverables/fria_drafts.md` drafts one assessment per high-risk system from the
 register's answers, with what only the employer knows left in brackets.
 
+## When the grace period ends
+
+`src/change_control.py`, report section 12, `reports/change_control.csv`. Every high-risk system in the register
+was on the market before 2 December 2027, so the high-risk rules reach it only with its first significant design
+change from that date (Art. 111(2) as replaced). The module reads each planned change in `data/change_log.csv`
+against a fixed table of change types (`CHANGE_TYPES`), each with its verdict, its basis and how certain it is:
+
+| Change | Significant? | If HR makes it | Basis |
+|---|---|---|---|
+| New model or software architecture | Yes | HR becomes provider | Recital 128; Art. 3(23) |
+| New input data or features | Judgement: assumed yes until the provider shows otherwise | HR becomes provider | Art. 3(23), Art. 10 |
+| Retraining within the documented change plan | No | - | Art. 43(4); interpretation for legacy systems |
+| Bug fixes, patches, interface | No | - | Art. 3(23) |
+| Configuration within the instructions for use | No | - | Art. 26(1) |
+| Same system to new countries or teams | No; national notices apply | - | - |
+| New purpose for a high-risk system | Yes | HR becomes provider | Art. 3(23), recital 177, Art. 25(1)(b) |
+| HR retrains a supplier's model | Yes | HR becomes provider | Art. 3(23), 25(1)(b) |
+| A non-high-risk system put to an Annex III use | Yes: it becomes high-risk | HR becomes provider | Art. 25(1)(c) |
+| Emotion recognition added | Prohibited, whatever the date | - | Art. 5(1)(f) |
+
+A significant change before 2 December 2027 leaves the grace period running (the type and model is placed on the
+market before the date); from that date it ends it. A system repurposed to a high-risk use is high-risk from the
+repurposing. The table lives in Python only: the workbook and the browser tool do not carry it.
+
 ## Two engines, one answer
 
 `src/register.py` computes the class, the role, the workers in scope and every obligation and rule; the workbook

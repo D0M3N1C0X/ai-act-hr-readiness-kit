@@ -2,7 +2,7 @@
 
 Every legal statement the kit relies on, where it comes from, and how far it has been checked. Read on
 **24 October 2026**; the statements added in version 1.2.0 (A20 onwards, France, the Netherlands, Ireland, Austria,
-Belgium) on **6 November 2026**. EUR-Lex, Légifrance and the RIS refuse automated reads, so those texts were read
+Belgium) on **6 November 2026**; the K rows and the recheck on **3 December 2026**. EUR-Lex, Légifrance and the RIS refuse automated reads, so those texts were read
 through the official open-data services of the same publishers, named in each row.
 
 **Status key**
@@ -66,6 +66,33 @@ through the official open-data services of the same publishers, named in each ro
 | A27 | Annex III 5(b): creditworthiness and credit scoring, except fraud detection; 5(c): risk assessment and pricing for life and health insurance | Annex III, 5(b)-(c) | Verified |
 | A28 | A DPIA contains at least a systematic description of the processing and its purposes, an assessment of necessity and proportionality, an assessment of the risks to data subjects' rights and freedoms, and the measures to address them | GDPR Art. 35(7)(a)-(d), [OJ text on the Publications Office](https://publications.europa.eu/resource/celex/32016R0679) | Verified · later amendments to the GDPR not checked |
 | A29 | Which DPIA section covers which FRIA element (`FRIA_ELEMENTS`) | Art. 27(1) against GDPR Art. 35(7) | Interpretation |
+
+## Changes to systems already on the market (report section 12)
+
+Read on **3 December 2026** in the Official Journal texts served by the Publications Office (CELEX 32024R1689 and
+32026R1744, XHTML).
+
+| # | Statement used in the kit | Where | Status |
+|---|---|---|---|
+| K01 | "Substantial modification": a change after placing on the market or putting into service, not foreseen or planned in the initial conformity assessment, as a result of which compliance with Chapter III Section 2 is affected or which results in a modification to the intended purpose | Reg. 2024/1689, Art. 3(23); not amended by Reg. 2026/1744 (its Art. 1(4) amends point (14) and adds a point, not (23)) | Verified |
+| K02 | A deployer is the provider of a high-risk system if it makes a substantial modification to one already on the market so that it remains high-risk, or modifies the intended purpose of a system not classified high-risk so that it becomes high-risk | Art. 25(1)(b)-(c); Reg. 2026/1744 replaces Art. 25(2) and part of 25(4), not 25(1) | Verified |
+| K03 | The initial provider is then no longer the provider of that system and cooperates with the new one (documentation, known limitations, technical access), unless it clearly specified that the system is not to be changed into a high-risk one | Art. 25(2) as replaced by Reg. 2026/1744, Art. 1(12) | Verified |
+| K04 | Changes a continuously learning system makes that the provider pre-determined at the initial conformity assessment, and documented, are not a substantial modification | Art. 43(4); recital 128; Reg. 2026/1744 replaces Art. 43(3) only | Verified |
+| K05 | A change of operating system or software architecture, or of the intended purpose, makes the system a new system needing a new conformity assessment | Recital 128 | Verified · recital |
+| K06 | "Significant change" in Art. 111(2) is to be understood as equivalent in substance to "substantial modification" | Recital 177 of Reg. 2024/1689 | Verified · recital |
+| K07 | Art. 111(2) as replaced: the Regulation applies to high-risk systems placed on the market or put into service before the date of application of Chapter III only if, as from that date, they are subject to significant changes in their designs | Reg. 2026/1744, Art. 1(39); see A18 | Verified |
+| K08 | For a system that never had a conformity assessment, "foreseen in the initial conformity assessment" is read as foreseen in the provider's documented change plan; new input data are treated as significant until the provider shows compliance is unaffected; HR using a high-risk system's output for a new decision is a change of intended purpose | `src/change_control.py`, `CHANGE_TYPES` | Interpretation |
+| K09 | The release plan of 2027-2028 (`data/change_log.csv`) | Invented for the demonstration | Synthetic |
+
+## Rechecked on 3 December 2026
+
+- **Commission guidelines on high-risk classification (Art. 6(5)):** the draft of 19 May 2026 was consulted on
+  until 23 July 2026; no final adoption was found. Secondary sources only (law firms' notes), so A24 stays "not
+  used".
+- **Art. 111(4), added by Reg. 2026/1744:** providers of generative systems placed on the market before 2 August
+  2026 comply with the marking duty of Art. 50(2) by 2 December 2026. A provider's duty; the writing assistant's
+  supplier, not the employer, carries it. Verified in the OJ text.
+- National authorities (N-AI rows) were read on 2 December 2026 and not re-read.
 
 ## Italy
 
