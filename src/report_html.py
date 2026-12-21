@@ -120,7 +120,7 @@ footer.colophon{max-width:44rem; margin:3.5rem auto 0; padding-top:1.25rem; bord
 
 COLOPHON = ('<footer class="colophon">Generated from <code>reports/ai_act_readiness.md</code> by '
             '<code>python3 src/run_all.py</code>. Synthetic organisation and systems. '
-            'Not legal advice. Source: <a href="https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit">'
+            'Rules last checked at the source on 3 December 2026. Not a certification, and not legal advice. Source: <a href="https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit">'
             'ai-act-hr-readiness-kit</a>.</footer>')
 
 PILLS = {"Prohibited": "flag", "High-risk": "warn", "In force": "flag",

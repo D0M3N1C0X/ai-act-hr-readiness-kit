@@ -27,6 +27,7 @@ from config import (
     NOT_APPLICABLE,
     OBLIGATIONS,
     ROOT,
+    SOURCES_CHECKED,
     SYSTEMS,
     VENDOR_QUESTIONS,
     WORKER_RULES,
@@ -44,6 +45,7 @@ CHOICES = {"supplier": ["Vendor", "In-house"], "scope": ["All", *DEPARTMENTS], "
 def cfg() -> dict:
     return {
         "assessment": ASSESSMENT_DATE.isoformat(),
+        "sources_checked": SOURCES_CHECKED.isoformat(),
         "dates": {"chapters_i_ii": D_CHAPTERS_I_II.isoformat(), "general": D_GENERAL.isoformat(),
                   "annex_iii": D_ANNEX_III.isoformat(), "public_legacy": D_PUBLIC_LEGACY.isoformat()},
         "classes": CLASSES, "countries": COUNTRIES, "country_names": COUNTRY_NAMES, "entities": ENTITIES,

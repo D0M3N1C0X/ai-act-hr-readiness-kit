@@ -2,10 +2,14 @@
 
 What changed in each release. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.3.0] - 2026-12-21
 
 ### Added
 
+- **For contributors and first-time readers**: a status line in the README that says how far the project has been
+  tested, [CONTRIBUTING.md](CONTRIBUTING.md), issue forms and a pull request template.
+- **The date the rules were last checked and the notice** "not a certification, and not legal advice" on the README,
+  the report and the browser tool, held together by `tests/test_notice.py`.
 - **When the grace period ends** (report section 12, `src/change_control.py`, `data/change_log.csv`,
   `reports/change_control.csv`). Every high-risk system in the register was on the market before 2 December 2027,
   so it comes under Chapter III with its first significant design change from that date (Art. 111(2) as replaced).
@@ -131,3 +135,5 @@ After an independent legal and code review:
 
 First release: twelve HR AI systems classified, thirteen obligations, eight national rules, an Excel register
 reconciled with Python, a report and a worker information pack.
+
+[1.3.0]: https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit/releases/tag/v1.3.0

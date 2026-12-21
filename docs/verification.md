@@ -200,7 +200,7 @@ agreements: [CCT n° 39](https://cnt-nar.be/sites/default/files/documents/CCT-CO
 
 ## What this kit is not
 
-- **Not legal advice**, and not an assessment of real systems: the organisation is real only in the sense that it is
+- **Not a certification of compliance, and not legal advice.** Nor is it an assessment of real systems: the organisation is real only in the sense that it is
   the one analysed in the other projects of the portfolio; its AI systems and the answers about them are invented.
 - **Not the provider's assessment.** Where a system is not high-risk under Article 6(3), the provider documents why;
   the register records the employer's reading and that the document should be on file.
