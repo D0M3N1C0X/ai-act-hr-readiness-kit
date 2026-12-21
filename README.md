@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="site-assets/cover-dark.png">
-  <img alt="Which of HR's AI systems are high-risk, and what do they owe? 8 of 21 Commission cases the kit's first questions got wrong, now all agree; 3 of 21 provider duties the in-house model meets; a merit pay review moves a 17.6% gap by 0.1 points, an equity fund cuts it to 15.5%." src="site-assets/cover-light.png">
-</picture>
+<a href="https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/"><img src="site-assets/cover.svg" alt="Which HR tools fall under the AI Act? Of 12 systems, one has to stop now and seven are high-risk." width="100%"></a>
 
 <p align="center">
   <a href="https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/"><b>Check your own AI systems</b></a> ·
