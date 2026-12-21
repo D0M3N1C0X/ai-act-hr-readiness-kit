@@ -18,6 +18,10 @@
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-6e6e73">
 </p>
 
+<!-- portfolio-status:start · generated from d0m3n1c0x.github.io/map/portfolio.json by tools/map.py; edit there, not here -->
+> **Status: prototype.** The rules are read at the source and dated, and the tool classifies your own systems. No lawyer has reviewed the classifications. Last checked: 21 December 2026.
+<!-- portfolio-status:end -->
+
 ## Why this matters
 
 HR is where the EU AI Act reaches most employers first. Screening CVs, targeting job ads, scoring performance,
@@ -37,7 +41,8 @@ Netherlands, Ireland, Austria or Belgium too.
 > **Synthetic systems, real law.** The organisation is the one in the pay transparency kit (3,443 workers); its twelve
 > AI systems are invented to cover the cases an HR function meets. The AI Act and the Omnibus were read in the
 > Official Journal, the national rules on the official legal databases or their open-data services, each with its
-> status in the [verification register](docs/verification.md). Not legal advice.
+> status in the [verification register](docs/verification.md): AI Act, Regulation (EU) 2024/1689, as amended by
+> Regulation (EU) 2026/1744; last checked on 3 December 2026. **Not a certification, and not legal advice.**
 
 ## The answer, for the HR director
 

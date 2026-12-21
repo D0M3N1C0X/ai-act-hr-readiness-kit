@@ -38,7 +38,7 @@ const UI = {
     nessunPaese: "No system is used in any of the nine countries this tool knows.", nessunaRegola: "No rule applies to these systems.",
     kSistemi: "AI systems", kVietati: "To stop now", kAlto: "High-risk", kGiorni: "Days to 2 December 2027",
     scarica: "Download in Excel", stampa: "Print", stampaTitolo: "AI Act check", stampaMeta: "{n} systems · {oggi}",
-    footer: "The same rules as the kit's Python register and Excel model, checked against each other on every change. Not legal advice.",
+    footer: "The same rules as the kit's Python register and Excel model, checked against each other on every change. Rules last checked at the source on 3 December 2026. Not a certification, and not legal advice.",
     rapporto: "Report", metodo: "Method", pacchetto: "Worker information pack", codice: "Code",
     na: "Considered and not applicable: {x}.", fornitore: "Provider and deployer", utilizzatore: "Deployer",
     cProhibited: "Prohibited", cHigh: "High-risk", cDerog: "Not high-risk (Art. 6(3))", cTransp: "Transparency only", cMinimal: "Minimal risk",
@@ -75,7 +75,7 @@ const UI = {
     eFile: "The file {f} could not be read: {e}", eNome: "Give the system a name.", eRighe: "Row {r}: «{v}» in column {c} is not a value the tool understands.",
     eNomi: "The file needs a column with the system's name.", caricati: "{n} systems loaded from {f}.",
     x_registro: "Register", x_obblighi: "Obligations", x_avvisi: "Telling workers", x_info: "About",
-    xRisposte: "Answers", xFonte: "Source", xData: "Date", xNota: "Not legal advice. Rules as read on {d}.",
+    xRisposte: "Answers", xFonte: "Source", xData: "Date", xNota: "Not a certification, and not legal advice. Rules last checked at the source on {d}.",
     hRegola: "Rule", hPaese: "Country", hCosa: "What it asks", hQuando: "When",
   },
   it: {
@@ -107,7 +107,7 @@ const UI = {
     nessunPaese: "Nessun sistema è usato in uno dei nove paesi che lo strumento conosce.", nessunaRegola: "Nessuna regola si applica a questi sistemi.",
     kSistemi: "Sistemi di AI", kVietati: "Da fermare subito", kAlto: "Ad alto rischio", kGiorni: "Giorni al 2 dicembre 2027",
     scarica: "Scarica in Excel", stampa: "Stampa", stampaTitolo: "Verifica AI Act", stampaMeta: "{n} sistemi · {oggi}",
-    footer: "Le stesse regole del registro in Python e del modello Excel del kit, confrontati a ogni modifica. Non è consulenza legale.",
+    footer: "Le stesse regole del registro in Python e del modello Excel del kit, confrontati a ogni modifica. Regole ricontrollate alla fonte il 3 dicembre 2026. Non è una certificazione né un parere legale.",
     rapporto: "Rapporto", metodo: "Metodo", pacchetto: "Pacchetto informative", codice: "Codice",
     na: "Considerati e non applicabili: {x}.", fornitore: "Fornitore e utilizzatore", utilizzatore: "Utilizzatore",
     cProhibited: "Vietato", cHigh: "Alto rischio", cDerog: "Non alto rischio (art. 6(3))", cTransp: "Solo trasparenza", cMinimal: "Rischio minimo",
@@ -144,7 +144,7 @@ const UI = {
     eFile: "Non riesco a leggere il file {f}: {e}", eNome: "Dai un nome al sistema.", eRighe: "Riga {r}: «{v}» nella colonna {c} non è un valore che lo strumento capisce.",
     eNomi: "Il file deve avere una colonna con il nome del sistema.", caricati: "{n} sistemi caricati da {f}.",
     x_registro: "Registro", x_obblighi: "Obblighi", x_avvisi: "Informare i lavoratori", x_info: "Informazioni",
-    xRisposte: "Risposte", xFonte: "Fonte", xData: "Data", xNota: "Non è consulenza legale. Regole lette il {d}.",
+    xRisposte: "Risposte", xFonte: "Fonte", xData: "Data", xNota: "Non è una certificazione né un parere legale. Regole ricontrollate alla fonte il {d}.",
     hRegola: "Regola", hPaese: "Paese", hCosa: "Cosa chiede", hQuando: "Quando",
   },
 };
@@ -528,7 +528,7 @@ $("scarica").addEventListener("click", () => {
     [], [t("prova", { x: it() ? IT_PROVA : CFG.literacy_evidence }), "", "", ""]];
   const fria = [[t("fria"), $("fria-stato").textContent], [], [t("hElemento"), t("hCosa"), t("hDpia"), t("hKit")],
     ...CFG.fria_elements.map((e) => { const [cosa, kit] = elemento(e); return [e.key, cosa, e.dpia, kit]; })];
-  const info = [[t("x_info"), ""], [t("xData"), oggi], [t("qDeployer"), t(DEPLOYERS[datore])], [t("xNota", { d: data(CFG.assessment) }), ""],
+  const info = [[t("x_info"), ""], [t("xData"), oggi], [t("qDeployer"), t(DEPLOYERS[datore])], [t("xNota", { d: data(CFG.sources_checked) }), ""],
     [t("metodo"), "https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit/blob/main/docs/method.md"]];
   download(writeXlsx([
     { name: t("x_registro"), rows: registro, widths: [34, 22, 20, 70, 18, 10, 10, 10, 10, 22, 18, 14, 14, 14, 14, 16, 14, 14, 14, 14, 14] },
