@@ -317,6 +317,7 @@ class Model:
             "processes performance": f'OR({C["monitors_workers"]}="Yes",AND({staff},{high}))',
             "selects": f'AND({C["annex_iii"]}="4(a)",{C["profiling"]}="Yes",{C["decides_about_people"]}="Yes")',
             "affects work": high,
+            "decides about people": f'{C["decides_about_people"]}="Yes"',
             "on employees": staff,
             "changes work organisation": f'OR({C["monitors_workers"]}="Yes",AND({staff},{high}))',
         }[cond]

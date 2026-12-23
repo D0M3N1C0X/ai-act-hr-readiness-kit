@@ -6,3 +6,6 @@ build/
 .claude/
 .DS_Store
 reports/*.fragment.html
+node_modules/
+test-results/
+playwright-report/

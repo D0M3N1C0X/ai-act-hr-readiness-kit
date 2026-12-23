@@ -74,6 +74,33 @@ def load() -> pd.DataFrame:
     return c
 
 
+def read(change_type: str, made_by: str, planned, cls: str, in_house: bool, legacy: bool = True) -> tuple:
+    """One change to one system: does it bring the system under the high-risk rules, from when, and does the employer
+    become its provider? web/engine.js mirrors it line by line. legacy: the type and model was on the market before
+    2 December 2027, so the grace period of Art. 111(2) covers the system until the change."""
+    t = CHANGE_TYPES[change_type]
+    sig = t.significant != NO
+    becomes_high = change_type == "repurpose_to_high_risk"
+    if t.prohibited:
+        outcome, start = "Prohibited from day one", planned
+    elif cls != HIGH_RISK and not becomes_high:
+        outcome, start = "No: the system is not high-risk", None
+    elif not legacy and not becomes_high:
+        outcome, start = "Already: the rules apply from 2 December 2027", D_ANNEX_III
+    elif not sig:
+        outcome, start = "No: the grace period continues", None
+    elif planned < D_ANNEX_III and not becomes_high:
+        outcome, start = "No: made before 2 December 2027, the grace period continues", None
+    else:
+        outcome = "Yes" if t.significant == YES else "Likely: assess before release"
+        start = max(planned, D_ANNEX_III)
+    # a new system changed before the date has no grace period to end, and the change makes the employer its provider
+    # all the same (Art. 25(1)(b)); one that is not high-risk has no provider's duties to pass on
+    provider = ("Already" if in_house else
+                "Yes" if t.makes_provider and made_by == "Employer" and start is not None else "No")
+    return outcome, start, provider
+
+
 def assess(c: pd.DataFrame | None = None, r: pd.DataFrame | None = None) -> pd.DataFrame:
     """One row per planned change: the reading, whether it brings the system under the high-risk rules and from
     when, whether the employer becomes its provider, and how many deployer obligations arrive with it."""
@@ -86,20 +113,7 @@ def assess(c: pd.DataFrame | None = None, r: pd.DataFrame | None = None) -> pd.D
         t = CHANGE_TYPES[x.change_type]
         cls = reg.loc[x.system_id, "class"]
         in_house = reg.loc[x.system_id, "role"] == "Provider and deployer"
-        sig = t.significant != NO
-        after = x.planned >= D_ANNEX_III
-        becomes_high = x.change_type == "repurpose_to_high_risk"
-        if t.prohibited:
-            outcome, start = "Prohibited from day one", x.planned
-        elif not sig:
-            outcome, start = "No: the grace period continues", None
-        elif not after and not becomes_high:
-            outcome, start = "No: made before 2 December 2027, the grace period continues", None
-        else:
-            outcome = "Yes" if t.significant == YES else "Likely: assess before release"
-            start = max(x.planned, D_ANNEX_III)
-        provider = ("Already" if in_house else
-                    "Yes" if t.makes_provider and x.made_by == "Employer" and start is not None else "No")
+        outcome, start, provider = read(x.change_type, x.made_by, x.planned, cls, in_house)
         duties = int((reg.loc[x.system_id, obligations] == register.YES).sum()) if cls == HIGH_RISK else 0
         rows.append({"change_id": x.change_id, "system_id": x.system_id, "system": reg.loc[x.system_id, "system"],
                      "class_now": cls, "planned": x.planned, "made_by": x.made_by, "change": x.description,

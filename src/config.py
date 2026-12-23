@@ -20,7 +20,7 @@ SOURCE_COMMIT = "0bfb9c9"
 SOURCE_SHA256 = "647531fa917a4f74"
 
 ASSESSMENT_DATE = date(2026, 10, 24)
-SOURCES_CHECKED = date(2026, 12, 3)   # last recheck of the register in docs/verification.md
+SOURCES_CHECKED = date(2026, 12, 3)   # last recheck of the whole register in docs/verification.md
 # The employer of the dry run has four entities; the register knows the rules of nine countries, so the browser tool
 # and the workbook work for an employer anywhere in them.
 ENTITIES = {"IT": "IT · Milan", "PL": "PL · Kraków", "DE": "DE · Munich", "ES": "ES · Barcelona"}
@@ -121,6 +121,18 @@ WORKER_RULES = [
      "agreement with the union representatives or, failing that, authorisation by the labour inspectorate; tools used "
      "to do the work and attendance records are exempt; the data can be used only with adequate information to workers",
      "Before the tool is installed"),
+    ("W-IT3", "IT", "No final decision on the employment relationship by automated processing alone",
+     "D.lgs. 179/2026 art. 41(1), (3), (4)", "decides about people",
+     "A natural person with effective, autonomous power takes the final decision on hiring, changing or ending the "
+     "relationship, on discipline and on performance evaluation; the worker's consent is no exception, and a decision "
+     "taken by the system alone is void. Searching for and selecting candidates is not a final decision. Give the "
+     "information of art. 1-bis of D.lgs. 152/1997 first and, on request, explain through a person what the AI "
+     "contributed and its main parameters", "Now, since 23 October 2026; the information before the processing starts"),
+    ("W-IT4", "IT", "AI in the health and safety risk assessment, with information and training",
+     "D.lgs. 179/2026 art. 42(2)-(3); D.lgs. 81/2008 art. 28", "changes work organisation",
+     "Assess in the risk assessment document (DVR) the systems that affect how work is organised, its pace, how it is "
+     "done or safety decisions, and inform and train the workers on the risks specific to AI",
+     "Now, since 23 October 2026; before the system is used on the work"),
     ("W-DE1", "DE", "Information and consultation on planned AI in work procedures", "BetrVG §90(1) Nr. 3, §90(2)",
      "in the country", "Inform the works council with the documents, and consult it while its views can still change "
      "the plan", "At the planning stage"),
@@ -203,6 +215,24 @@ WORKER_RULES = [
      "concerned of every aspect of the monitoring", "Before the monitoring system is installed"),
 ]
 WORKER_KEYS = [r[0] for r in WORKER_RULES]
+# Rules owed only from a number of employees in the country, as each rule's text or its act says. The register states
+# them; the browser tool, which can ask for the number, applies them.
+MIN_STAFF = {"W-FR1": 50, "W-FR2": 50, "W-NL1": 50, "W-NL2": 50, "W-NL3": 50, "W-IE1": 50, "W-AT1": 5, "W-AT2": 5,
+             "W-AT3": 5, "W-BE1": 50}
+
+# Who supervises the AI Act for an HR system, in one line for the browser tool: English, Italian. The full reading, with
+# its source and status, is data/national_authorities.csv.
+AUTHORITY_SHORT = {
+    "IT": ("ACN, the national cybersecurity agency", "ACN, Agenzia per la cybersicurezza nazionale"),
+    "PL": ("KRiBSI, the AI Commission (Act of 3 July 2026)", "KRiBSI, la Commissione per l'IA (legge del 3 luglio 2026)"),
+    "DE": ("Bundesnetzagentur", "Bundesnetzagentur"),
+    "ES": ("AESIA; its formal designation is pending", "AESIA; la designazione formale è in attesa"),
+    "FR": ("Not designated yet; the DGCCRF is the contact point", "Non ancora designata; il punto di contatto è la DGCCRF"),
+    "NL": ("Not designated yet; the RDI is the contact point", "Non ancora designata; il punto di contatto è la RDI"),
+    "IE": ("Workplace Relations Commission", "Workplace Relations Commission"),
+    "AT": ("Not designated yet", "Non ancora designata"),
+    "BE": ("Not designated yet", "Non ancora designata"),
+}
 
 # ---- Questions for the supplier --------------------------------------------------------------------------------------
 # What the employer can only do with the supplier's help, asked before signing or at renewal. Each question applies to

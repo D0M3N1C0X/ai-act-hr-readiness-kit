@@ -138,6 +138,7 @@ def triggers(condition: str, country: str, s: dict, cls: str) -> bool:
         "processes performance": s["monitors_workers"] == YES or (staff and high),
         "selects": s["annex_iii"] == "4(a)" and s["profiling"] == YES and s["decides_about_people"] == YES,
         "affects work": high,
+        "decides about people": s["decides_about_people"] == YES,
         "on employees": staff,
         "changes work organisation": s["monitors_workers"] == YES or (staff and high),
     }[condition]

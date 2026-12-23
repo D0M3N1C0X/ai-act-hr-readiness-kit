@@ -26,13 +26,16 @@ Whatever the country, a notice that would satisfy all nine regimes covers the sa
 
 | | |
 |---|---|
-| **Rule** | D.lgs. 152/1997, art. 1-bis, as recalled by L. 132/2025, art. 11(2); Statuto dei lavoratori, art. 4 for tools that allow remote monitoring |
+| **Rule** | D.lgs. 152/1997, art. 1-bis, as recalled by L. 132/2025, art. 11(2); D.lgs. 179/2026, art. 41-42; Statuto dei lavoratori, art. 4 for tools that allow remote monitoring |
 | **Applies to** | Decision or monitoring systems that are *integralmente automatizzati* (fully automated) and bear on hiring, management, termination, task assignment, or monitoring and evaluating workers (co. 1). The register leaves out systems used only on applicants who are never hired; candidates who are hired are told at hiring |
 | **Tell** | Each worker, in writing, and the company union representatives (RSA/RSU) or, where there are none, the territorial offices of the unions comparatively most representative at national level (co. 6) |
 | **When** | Before work starts; any change to the information that alters working conditions, in writing at least 24 hours before (co. 5) |
 | **Content** | The aspects of the employment relationship affected; purposes; logic and functioning; categories of data and main parameters used to programme or train the system, including how performance is evaluated; control measures and correction processes, and the person responsible for the quality management system; accuracy, robustness and cybersecurity levels and the metrics used to measure them, and possible discriminatory effects (co. 2); in a structured, commonly used, machine-readable format (co. 6) |
 | **Rights** | The worker, directly or through the unions, can access the data and ask for further information; the employer answers in writing within 30 days (co. 3) |
 | **Monitoring tools** | Art. 4: only for organisational and production needs, safety or protection of company assets, after an agreement with the union representatives or, failing that, authorisation from the labour inspectorate; tools used to perform the work and attendance records are exempt; the data can be used only if workers have adequate information on how the tools are used (co. 1-3) |
+| **Who decides** | Since 23 October 2026 a natural person with effective, autonomous power takes the final decision on hiring, changing or ending the relationship, on discipline and on performance evaluation; one taken by automated processing alone is void, and the worker's consent does not cure it. Selecting candidates is not a final decision (D.lgs. 179/2026, art. 41(1), (4)) |
+| **Explanation** | On request, a person explains the decision intelligibly: what the AI contributed and its main parameters (art. 41(3)). No deadline is set |
+| **Health and safety** | Systems that affect how work is organised, its pace or how it is done go into the risk assessment document (DVR); workers are informed and trained on the risks specific to AI (art. 42(2)-(3)) |
 | **Open point** | Whether "fully automated" still limits the duty now that L. 132/2025 extends it to the use of AI "in the cases and in the manner" of art. 1-bis. The register applies the narrow reading and flags it |
 
 **Modello (italiano)**
@@ -56,7 +59,11 @@ Whatever the country, a notice that would satisfy all nine regimes covers the sa
 > **Accuratezza, robustezza, sicurezza.** [Livello di accuratezza e metrica usata; misure di robustezza e di
 > cybersicurezza]. Verifichiamo ogni [periodo] l'assenza di effetti discriminatori, con [misura].
 >
-> **I suoi diritti.** Può accedere ai dati che la riguardano e chiedere ulteriori informazioni, direttamente o tramite
+> **Chi decide.** Le decisioni finali sul suo rapporto di lavoro, sui provvedimenti disciplinari e sulla valutazione delle
+> prestazioni sono prese da [ruolo], che può discostarsi dal risultato del sistema (art. 41 D.lgs. 179/2026).
+>
+> **I suoi diritti.** Può chiedere che una persona le spieghi una decisione, il contributo del sistema e i parametri
+> principali. Può accedere ai dati che la riguardano e chiedere ulteriori informazioni, direttamente o tramite
 > le rappresentanze sindacali, scrivendo a [contatto]; risponderemo per iscritto entro 30 giorni. Ogni modifica di
 > queste informazioni le sarà comunicata per iscritto almeno 24 ore prima.
 >

@@ -2,7 +2,8 @@
 
 Every legal statement the kit relies on, where it comes from, and how far it has been checked. Read on
 **24 October 2026**; the statements added in version 1.2.0 (A20 onwards, France, the Netherlands, Ireland, Austria,
-Belgium) on **6 November 2026**; the K rows and the recheck on **3 December 2026**. EUR-Lex, Légifrance and the RIS refuse automated reads, so those texts were read
+Belgium) on **6 November 2026**; the K rows and the recheck on **3 December 2026**; Italy's D.lgs. 179/2026 (I06-I10), the draft assessment template
+and the authorities list on **23 December 2026**. EUR-Lex, Légifrance and the RIS refuse automated reads, so those texts were read
 through the official open-data services of the same publishers, named in each row.
 
 **Status key**
@@ -94,6 +95,22 @@ Read on **3 December 2026** in the Official Journal texts served by the Publicat
   supplier, not the employer, carries it. Verified in the OJ text.
 - National authorities (N-AI rows) were read on 2 December 2026 and not re-read.
 
+## Rechecked on 23 December 2026
+
+A partial recheck: the rows above keep the date of 3 December 2026 unless named here.
+
+- **Italy's D.lgs. 7 October 2026 no. 179** was missing from the kit: in force since 23 October 2026, it is now rules
+  W-IT3 and W-IT4 and rows I06-I10. No amendment to L. 132/2025 art. 11 or D.lgs. 152/1997 art. 1-bis was found in it.
+- **Reg. 2026/1744** was read again in the Official Journal text up to its Art. 1(25): new Art. 4, 25(2), 27(4)-(5) and
+  43(3) as stated here; Art. 5(1)(f), 6(3)-(4) and 27(1) not amended. Its recital 40 confirms 2 December 2027.
+- **The AI Office's template for the fundamental rights impact assessment** was published as a draft on 16 November
+  2026, open to comments until 15 January 2027. Its seven headings are known from secondary sources only (law firms' and
+  consultants' notes); the browser tool's draft follows them and says so. The final template replaces it.
+- **Commission guidelines on high-risk classification:** still the draft of 19 May 2026 (secondary sources). Their HR
+  examples agree with the register's classes; not used as a source.
+- **The Commission's list of authorities**, last updated 25 November 2026, is unchanged for the nine countries. For
+  Ireland it now names the AI Office of Ireland (Oifig IS na hÉireann) as contact point.
+
 ## Italy
 
 | # | Statement | Source | Status |
@@ -102,6 +119,11 @@ Read on **3 December 2026** in the Official Journal texts served by the Publicat
 | I02 | Employers inform workers of the use of AI in the cases and in the manner of art. 1-bis | [L. 132/2025, art. 11(2)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art11); in force 10 October 2025 | Verified · whether it widens the "fully automated" limit: Interpretation |
 | I03 | Any change to the information already given that alters working conditions is notified in writing at least 24 hours before | D.lgs. 152/1997 art. 1-bis co. 5 | Verified |
 | I04 | Tools that allow remote monitoring may be used only for organisational and production needs, safety or protection of company assets, after an agreement with the union representatives or, failing that, authorisation by the labour inspectorate; tools used to perform the work and attendance records are exempt; the data are usable only with adequate information to workers and under data protection law | [Statuto dei lavoratori, art. 4](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4), co. 1-3 | Verified |
+| I06 | Final decisions on establishing, changing or ending the employment relationship, disciplinary measures and performance evaluations may not be taken solely on the basis of automated processing; they are reserved to a natural person with effective and autonomous power, and the worker's consent is no exception. Searching for and selecting candidates, not admitting one to the next stage included, are not final decisions | D.lgs. 7 October 2026 no. 179, art. 41(1); act, title and dates on [Normattiva](https://www.normattiva.it/eli/id/2026/10/08/26G00200/ORIGINAL) (GU no. 234 of 8 October 2026, in force 23 October 2026) | Official text, read in a reproduced print on 23 December 2026 |
+| I07 | Before the processing starts the employer gives the information of art. 1-bis of D.lgs. 152/1997; on request, a natural person explains the decision intelligibly, with the AI's influence on it and the main parameters; no deadline is set. Dismissals and decisions taken in breach of paragraph 1 are void | D.lgs. 179/2026, art. 41(3)-(4) | Official text, read in a reproduced print · whether paragraph 3 widens art. 1-bis beyond fully automated systems: open |
+| I08 | AI systems that affect the organisation, pace or manner of work or safety decisions are assessed in the art. 28 D.lgs. 81/2008 risk assessment; workers are informed and trained on the risks specific to AI | D.lgs. 179/2026, art. 42(2)-(3) | Official text, read in a reproduced print |
+| I09 | Fines: Art. 5 up to €35 million or 7% of turnover; Art. 16, 22-26, 50, 73 and 80 up to €15 million or 3%; wrong information up to €7.5 million or 1%; Art. 27 and 86 up to €1 million or 0.5%; for SMEs the lower amount applies (AI Act Art. 99(6)) | D.lgs. 179/2026, art. 23 | Official text, read in a reproduced print |
+| I10 | Art. 41 is read as reaching every system that decides about people, hiring decisions included; art. 42 every system that monitors workers, or is used on employees and high-risk | `WORKER_RULES`, W-IT3 and W-IT4 | Interpretation |
 | I05 | Art. 1-bis informs "il lavoratore"; systems used only on applicants who are never hired are left out of the register's count | D.lgs. 152/1997 art. 1-bis co. 1 | Interpretation |
 
 ## Germany

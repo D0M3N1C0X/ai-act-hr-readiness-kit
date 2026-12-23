@@ -1,0 +1,11 @@
+{
+  "name": "AI Act Readiness Kit for HR",
+  "short_name": "AI Act HR",
+  "description": "From the list of HR's AI tools to the duties, the plan and the documents, without uploading anything.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3f9",
+  "theme_color": "#4b1f70",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

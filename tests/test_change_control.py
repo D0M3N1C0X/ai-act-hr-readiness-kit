@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 
 import change_control as K
-from config import D_ANNEX_III, REPORTS
+from config import D_ANNEX_III, HIGH_RISK, REPORTS
 
 
 def one(change_type, planned, made_by="Supplier", system="S01"):
@@ -56,3 +56,13 @@ def test_the_report_and_csv_carry_the_plan():
     assert len(csv) == s["changes"] == len(K.load())
     md = (REPORTS / "ai_act_readiness.md").read_text(encoding="utf-8")
     assert f"Of {s['changes']} changes planned for 2027-2028, {s['pulled']} bring a system" in md
+
+
+@pytest.mark.parametrize("args,outcome,provider", [
+    (("architecture", "Supplier", date(2028, 6, 1), "Minimal risk", False), "No: the system is not high-risk", "No"),
+    (("architecture", "Supplier", date(2028, 6, 1), HIGH_RISK, False, False), "Already: the rules apply", "No"),
+    (("employer_retrain", "Employer", date(2028, 6, 1), HIGH_RISK, False, False), "Already: the rules apply", "Yes"),
+    (("repurpose_to_high_risk", "Employer", date(2028, 6, 1), "Minimal risk", False), "Yes", "Yes")])
+def test_systems_with_no_grace_period_to_end(args, outcome, provider):
+    got = K.read(*args)
+    assert got[0].startswith(outcome) and got[2] == provider

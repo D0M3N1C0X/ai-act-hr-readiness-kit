@@ -47,7 +47,7 @@ Netherlands, Ireland, Austria or Belgium too.
 |---|---|
 | **One system has to stop now.** A video interview pilot in Barcelona infers candidates' emotions from voice and face: prohibited at work since February 2025 (Art. 5(1)(f)), fines up to €35 million or 7% of turnover. | **Seven of twelve systems are high-risk**, from CV screening to the pay review recommender. The duties apply from **2 December 2027**, 404 days from this assessment; for systems already on the market, from their next significant design change (Art. 111(2)). |
 | **The attrition model makes the employer a provider.** HR analytics put it into service for the employer's own use, so the provider's duties come with it (Art. 3(3) and 16). The real model, in [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics), covers 3 of 21 provider duties, partly 10, and misses 8: the analysis is done, the paperwork is not, and its planned version 1.1 ends the grace period. | **AI literacy applies already** to the staff using 11 systems (Art. 4, softened by the Omnibus). Telling people they are talking to an AI is the supplier's duty for 2 (Art. 50(1)); the employer checks it. |
-| **Germany's works council is the constraint today**: 11 systems to inform it about, at least 5 that need its agreement before use (BetrVG §87(1) Nr. 6). | **Spain owes the works council the parameters of 7 systems; Italy, a written notice for 1 fully automated system** and a union agreement for a monitoring tool; Poland, two weeks' notice of monitoring. |
+| **Germany's works council is the constraint today**: 11 systems to inform it about, at least 5 that need its agreement before use (BetrVG §87(1) Nr. 6). | **Spain owes the works council the parameters of 7 systems; Italy, a written notice for 1 fully automated system** and a union agreement for a monitoring tool; Poland, two weeks' notice of monitoring. **Since 23 October 2026 Italy also wants a person to take the final decision** where AI helps decide about people: 6 systems, one of which decides alone today (D.lgs. 179/2026, art. 41). |
 | **94 questions for the suppliers**, most of them for the six bought high-risk systems: the Article 13 instructions for use, accuracy by group, logs, and a warning before the design change that would end the Article 111(2) grace period. | **28 AI literacy modules to run** across the systems, from basics for every user to oversight training for the named overseers; the record shows the measures taken, as the Omnibus wording asks, not a level reached. |
 | **The classification was tested against the Commission's own examples.** On the 21 workplace cases of emotion recognition in its guidelines on prohibited practices, the kit's first questions, read literally, agreed on 13: they banned emotion read from text or from customers and allowed wellbeing and stress monitoring. The questions now follow the guidelines. | **The interview scheduler is the one fragile class**: it rests on three answers (its Annex III area, its Article 6(3) condition and whether it profiles anyone), so its Article 6(4) assessment is the one to document. |
 | **Who supervises depends on the country.** Ireland gives HR's AI systems to the Workplace Relations Commission, Germany and Poland to one general authority (Bundesnetzagentur, the new AI Commission); Italy gives market surveillance to ACN and adds a duty of its own to tell workers AI is used (Law 132/2025, art. 11). Verified at the source for 4 of 9 countries; France, the Netherlands, Austria and Belgium have designated no one yet. | **The pay review recommender cannot close the pay gaps on its own.** Run on the pay transparency kit's payroll with a 3% budget, merit designs move the group gap by 0.1 points at most; setting €1.91 million of the same budget aside first for the flagged categories clears all 12 and brings the gap from 17.6% to 15.5%. |
@@ -56,14 +56,24 @@ Netherlands, Ireland, Austria or Belgium too.
 
 ## Check your own systems
 
-The same register runs in the browser. Say what kind of employer you are, answer plain questions about each AI system
-("does it score or rank people?", "does it infer a worker's emotions from their face or voice?"), or load the list you already have in Excel or CSV: each
-system gets its class and the reason, the obligations with their dates, the national rules on telling the workers in
-nine countries, the questions for its supplier and the literacy modules it calls for, with the fundamental rights
-impact assessment where it is owed; the result downloads as an Excel workbook. English and Italian. **Nothing leaves
-the computer.**
+The same register runs in the browser, as a workspace with seven stops:
 
-<p align="center"><a href="https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/"><img alt="The browser tool: a call centre mood tracker checked question by question, with the emotion and medical-or-safety questions worded from the Commission guidelines and a prohibited verdict; then the twelve sample systems, their classes and whom to tell in each country." src="site-assets/tool.webp" width="100%"></a></p>
+1. **Systems.** Pick what the tool does from sixteen usual kinds and check the answers it suggests, or load the list you
+   already have in Excel or CSV. A question left open stays open: it never counts as a no.
+2. **Result.** Each class is a line and each system a stop, with the reason and the dates.
+3. **Countries.** Whom to tell in nine countries, before what, and where the number of employees switches a rule off.
+4. **Plan.** Every duty with a tick per system, a person, a date and where the proof is.
+5. **Changes.** Before a release: does it start the high-risk duties, or make you the provider?
+6. **Registers.** Requests for an explanation, each with its deadline and a reply to complete, and incidents with what is
+   still owed to the supplier and the authority.
+7. **Documents.** The report for management, the notice for each country, the questions for the supplier, a fundamental
+   rights impact assessment, the oversight assignment and the literacy plan in Word; the register in Excel; the dates
+   for a calendar.
+
+English and Italian, computer and phone. **Nothing leaves the computer**: work that takes weeks is saved in a file on
+your own disk, encrypted with your password.
+
+<p align="center"><a href="https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/"><img alt="The browser tool, on the result of the sample employer: one system to stop, seven high-risk, and a metro map where each class is a line and each system a stop." src="site-assets/tool.webp" width="100%"></a></p>
 
 ## What you get
 
@@ -71,7 +81,7 @@ the computer.**
 |---|---|---|
 | [`ai_act_hr_register.xlsx`](deliverables/ai_act_hr_register.xlsx) | the HR, legal and data protection team | Fourteen sheets: the register with twenty-three answers per system and its class, the obligations each system triggers, the national rules on telling the workers, the questions for each supplier, the literacy modules, the fundamental rights impact assessment, a timeline, the Commission's 21 cases classified by the register, the in-house model's provider file, headcount, settings and a reconciliation sheet. **Every class, obligation, rule, question and module is a live formula**: change an answer, or the kind of employer, and the register follows. |
 | [`ai_act_readiness.md`](reports/ai_act_readiness.md) · [online](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/) | the HR director and the board | Answer first: the register, what applies when, the notices country by country, the boundary cases, when each system's grace period ends, the next 90 days. |
-| [Browser tool](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/) | the HR business partner, on the client's own systems | Guided questions or a file; class, obligations and notices per system; an Excel download. Runs in the page. |
+| [Browser tool](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/) | the HR business partner, on the client's own systems | Seven stops, from the list of systems to the documents: classes on a map, whom to tell in nine countries, a plan with names and dates, a check on each release, registers of requests and incidents, six Word documents, an Excel register and a calendar. Work is saved in an encrypted file. Runs in the page, offline too. |
 | [`supplier_questionnaire.md`](deliverables/supplier_questionnaire.md) | procurement and the system owners | The questions to send each system's supplier, with the article behind each, ready to send. |
 | [`ai_literacy_plan.md`](deliverables/ai_literacy_plan.md) | HR learning and development | Six modules, for whom, what they cover, which systems call for each, and the evidence to keep. |
 | [`fria_drafts.md`](deliverables/fria_drafts.md) | the DPO and HR | A fundamental rights impact assessment drafted for each high-risk system, pre-filled from the register and mapped to the DPIA. |
@@ -117,7 +127,7 @@ the computer.**
 
 | | |
 |---|---|
-| **Three engines, one answer** | Python and the workbook's live formulas, reconciled on 838 checks and recalculated in CI by LibreOffice; the browser tool checked against Python on 16,309 values from the twelve systems under each kind of employer and 2,000 random ones; tests change an answer, or the kind of employer, and check the workbook follows |
+| **Three engines, one answer** | Python and the workbook's live formulas, reconciled on 864 checks and recalculated in CI by LibreOffice; the browser tool checked against Python on 17,524 values from the twelve systems under each kind of employer, 2,000 random ones and 1,200 planned changes, and used end to end in a real browser; tests change an answer, or the kind of employer, and check the workbook follows |
 | **Law read in the original** | the Official Journal for the AI Act, the Omnibus and the GDPR; normattiva, gesetze-im-internet and the BOE for the Italian, German and Spanish rules; the Dutch and Austrian governments' open-data services, the Irish Statute Book, the National Labour Council in Belgium and the Ministry of Labour's official code in France (the Polish rules through secondary sources); a [verification register](docs/verification.md) with the status of each |
 | **Reproducible** | one command rebuilds every output; CI fails if a rebuilt file differs from the committed one |
 

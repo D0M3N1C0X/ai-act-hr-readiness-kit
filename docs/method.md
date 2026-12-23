@@ -107,12 +107,14 @@ Fifteen obligations, each with the condition that triggers it and the date it ap
 
 ## Telling the workers
 
-Nineteen national rules (`WORKER_RULES`), each tied to the answers:
+Twenty-one national rules (`WORKER_RULES`), each tied to the answers:
 
 | Rule | Triggered when the system is used in the country and |
 |---|---|
 | IT art. 1-bis | used on employees, fully automated, and high-risk or monitoring workers (applicants who are hired are told at hiring) |
 | IT Statuto art. 4 | monitors workers |
+| IT D.lgs. 179/2026 art. 41 | decides about people: a person takes the final decision; selection is out, hiring is in |
+| IT D.lgs. 179/2026 art. 42 | monitors workers, or is used on employees and high-risk: it affects how work is done |
 | DE §90 and §80(3) | used in Germany at all: every system changes how HR staff or others work |
 | DE §87(1) Nr. 6 | monitors workers, or is used on employees and high-risk; a minimum, since courts read "able to monitor" broadly |
 | DE §95 | Annex III 4(a), profiling and deciding about people: it applies selection criteria (§95(1); §95(2a) where AI helps draw them up) |
@@ -132,7 +134,7 @@ Nineteen national rules (`WORKER_RULES`), each tied to the answers:
 
 A prohibited system triggers none of them: it has to stop, not be notified. Size thresholds (50 employees in France,
 the Netherlands, Ireland and Belgium; five in Austria) are stated in each rule's text rather than computed: the
-register does not hold headcount for these countries.
+register does not hold headcount for these countries. The browser tool asks for it and applies them (`MIN_STAFF`).
 
 ## Questions for the supplier
 
