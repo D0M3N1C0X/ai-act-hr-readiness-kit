@@ -79,10 +79,30 @@ export function triggers(condition, country, s, cls) {
     case "processes performance": return s.monitors_workers === YES || (staff && high);
     case "selects": return s.annex_iii === "4(a)" && s.profiling === YES && s.decides_about_people === YES;
     case "affects work": return high;
+    case "decides about people": return s.decides_about_people === YES;
     case "on employees": return staff;
     case "changes work organisation": return s.monitors_workers === YES || (staff && high);
     default: throw new Error(`unknown condition ${condition}`);
   }
+}
+
+// Does a rule with a size threshold reach an employer with this many people in the country? true, false, or null when
+// the number is not known. Python states the thresholds in each rule's text; here the page can ask for the number.
+export const reaches = (rule, staff) => (!rule.min_staff ? true : Number.isFinite(staff) && staff !== null ? staff >= rule.min_staff : null);
+
+// One change to one system, the twin of change_control.read: does it bring the system under the high-risk rules, from
+// when, and does the employer become its provider?
+export function readChange(c, cfg) {
+  const t = cfg.change_types[c.type], D = cfg.dates.annex_iii, high = c.type === "repurpose_to_high_risk";
+  let outcome, start = null;
+  if (t.prohibited) { outcome = "Prohibited from day one"; start = c.planned; }
+  else if (c.class !== HIGH_RISK && !high) outcome = "No: the system is not high-risk";
+  else if (!c.legacy && !high) { outcome = "Already: the rules apply from 2 December 2027"; start = D; }
+  else if (t.significant === "No") outcome = "No: the grace period continues";
+  else if (c.planned < D && !high) outcome = "No: made before 2 December 2027, the grace period continues";
+  else { outcome = t.significant === YES ? "Yes" : "Likely: assess before release"; start = c.planned > D ? c.planned : D; }
+  const provider = c.in_house ? "Already" : t.makes_provider && c.made_by === "Employer" && start !== null ? "Yes" : "No";
+  return { outcome, from: start, provider };
 }
 
 // One result per system: class, role, workers in scope (null without a headcount), obligations, national rules,
@@ -102,26 +122,63 @@ export function daysBetween(fromIso, toIso) {
   return Math.round((Date.parse(`${toIso}T00:00:00Z`) - Date.parse(`${fromIso}T00:00:00Z`)) / 86400000);
 }
 
+// ---- Systems with questions still open -------------------------------------------------------------------------
+// An answer nobody gave is "" and never counts as No. A class is given only when every way of filling the gaps leads
+// to the same one.
+const OPTIONS = { infers_emotions: [YES, "No"], medical_or_safety: [YES, "No"], annex_iii: ["None", "4(a)", "4(b)"], profiling: [YES, "No"],
+  art6_3_condition: ["None", "(a)", "(b)", "(c)", "(d)"], interacts: [YES, "No"] };
+export function possibleClasses(s) {
+  let all = [{ ...s }];
+  for (const [k, values] of Object.entries(OPTIONS)) if (!s[k]) all = all.flatMap((x) => values.map((v) => ({ ...x, [k]: v })));
+  return [...new Set(all.map(classify))];
+}
+// The questions that matter for this system and have no answer yet. A prohibited system has to stop: the rest is moot.
+export function missing(s, countries) {
+  const out = [], need = (k) => { if (!s[k]) out.push(k); };
+  if (!s.system) out.push("system");
+  need("supplier");
+  if (!countries.some((c) => s[`in_${c.toLowerCase()}`] === YES)) out.push("countries");
+  need("applicants"); need("infers_emotions");
+  if (s.infers_emotions === YES) need("medical_or_safety");
+  if (possibleClasses(s).join() === PROHIBITED) return out;
+  need("annex_iii");
+  if (s.annex_iii && s.annex_iii !== "None") { need("profiling"); if (s.profiling === "No") need("art6_3_condition"); }
+  for (const k of ["interacts", "decides_about_people", "fully_automated", "monitors_workers", "controls_input_data", "on_market_before"]) need(k);
+  if (s.to_confirm) out.push("to_confirm");
+  return out;
+}
+// Answers that only matter after an earlier one, and the ones a complete system may leave out, set to what the rules expect.
+export function settle(s) {
+  const x = { ...s, scope: "All" };
+  if (x.infers_emotions === "No") x.medical_or_safety = "No";
+  if (x.annex_iii === "None") { x.profiling = "No"; x.art6_3_condition = "None"; }
+  if (x.profiling === YES) x.art6_3_condition = "None";
+  return x;
+}
+
 // ---- Reading answers from a user's file -----------------------------------------------------------------------
 // Yes/No in the forms exports use, in English, Italian, German, Spanish, Polish, French and Dutch; anything else is an
-// error the page shows with the row number.
+// error the page shows with the row number. An empty cell is a question still open, not a No.
 const YESES = new Set(["yes", "y", "si", "true", "1", "x", "ja", "tak", "vero", "oui"]);
-const NOS = new Set(["no", "n", "false", "0", "", "nein", "nie", "falso", "non", "nee"]);
+const NOS = new Set(["no", "n", "false", "0", "nein", "nie", "falso", "non", "nee"]);
 export function yesNo(v) {
   const t = String(v ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").trim().toLowerCase();
+  if (t === "") return "";
   if (YESES.has(t)) return YES;
   if (NOS.has(t)) return "No";
   return null;
 }
 export function annex(v) {
   const t = String(v ?? "").toLowerCase().replace(/[\s()]/g, "");
-  if (["", "none", "no", "nessuno", "-"].includes(t)) return "None";
+  if (t === "") return "";
+  if (["none", "no", "nessuno", "nessunadelledue", "-"].includes(t)) return "None";
   if (["4a", "a"].includes(t)) return "4(a)";
   if (["4b", "b"].includes(t)) return "4(b)";
   return null;
 }
 export function condition63(v) {
   const t = String(v ?? "").toLowerCase().replace(/[\s()]/g, "");
-  if (["", "none", "no", "nessuna", "-"].includes(t)) return "None";
+  if (t === "") return "";
+  if (["none", "no", "nessuna", "-"].includes(t)) return "None";
   return ["a", "b", "c", "d"].includes(t) ? `(${t})` : null;
 }

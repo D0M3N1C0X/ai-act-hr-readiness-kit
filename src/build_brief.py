@@ -41,7 +41,7 @@ def build() -> str:
     notices = [("Germany", f"inform the works council about {w['W-DE1']} systems; its agreement for {w['W-DE2']}"),
                ("Spain", f"the works council is owed the parameters of {w['W-ES1']}"),
                ("Italy", f"written notice for {w['W-IT1']} fully automated system; union agreement for "
-                         f"{w['W-IT2']} monitoring tool"),
+                         f"{w['W-IT2']} monitoring tool; a person takes the final decision for {w['W-IT3']}"),
                ("Poland", f"two weeks' notice before {w['W-PL1']} monitoring tool")]
     notice_rows = "\n".join(f"<tr><td>{c}</td><td class=\"why\">{html.escape(t)}</td></tr>" for c, t in notices)
     hr = WORDS[s["n_" + HIGH_RISK]]

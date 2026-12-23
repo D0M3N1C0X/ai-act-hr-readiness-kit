@@ -323,7 +323,8 @@
    "source": "D.lgs. 152/1997 art. 1-bis co. 1-6; L. 132/2025 art. 11",
    "when": "fully automated",
    "what": "In writing, to each worker and to the union representatives (RSA/RSU): the aspects of the job affected, purposes, logic and functioning, data and main parameters, control and correction measures, accuracy, robustness and cybersecurity, possible discriminatory effects; in a structured, machine-readable format",
-   "timing": "Before work starts; at least 24 hours before any change to that information"
+   "timing": "Before work starts; at least 24 hours before any change to that information",
+   "min_staff": 0
   },
   {
    "key": "W-IT2",
@@ -332,7 +333,28 @@
    "source": "Statuto dei lavoratori, art. 4",
    "when": "monitors",
    "what": "Only for organisational and production needs, safety or protection of company assets, and with an agreement with the union representatives or, failing that, authorisation by the labour inspectorate; tools used to do the work and attendance records are exempt; the data can be used only with adequate information to workers",
-   "timing": "Before the tool is installed"
+   "timing": "Before the tool is installed",
+   "min_staff": 0
+  },
+  {
+   "key": "W-IT3",
+   "country": "IT",
+   "name": "No final decision on the employment relationship by automated processing alone",
+   "source": "D.lgs. 179/2026 art. 41(1), (3), (4)",
+   "when": "decides about people",
+   "what": "A natural person with effective, autonomous power takes the final decision on hiring, changing or ending the relationship, on discipline and on performance evaluation; the worker's consent is no exception, and a decision taken by the system alone is void. Searching for and selecting candidates is not a final decision. Give the information of art. 1-bis of D.lgs. 152/1997 first and, on request, explain through a person what the AI contributed and its main parameters",
+   "timing": "Now, since 23 October 2026; the information before the processing starts",
+   "min_staff": 0
+  },
+  {
+   "key": "W-IT4",
+   "country": "IT",
+   "name": "AI in the health and safety risk assessment, with information and training",
+   "source": "D.lgs. 179/2026 art. 42(2)-(3); D.lgs. 81/2008 art. 28",
+   "when": "changes work organisation",
+   "what": "Assess in the risk assessment document (DVR) the systems that affect how work is organised, its pace, how it is done or safety decisions, and inform and train the workers on the risks specific to AI",
+   "timing": "Now, since 23 October 2026; before the system is used on the work",
+   "min_staff": 0
   },
   {
    "key": "W-DE1",
@@ -341,7 +363,8 @@
    "source": "BetrVG §90(1) Nr. 3, §90(2)",
    "when": "in the country",
    "what": "Inform the works council with the documents, and consult it while its views can still change the plan",
-   "timing": "At the planning stage"
+   "timing": "At the planning stage",
+   "min_staff": 0
   },
   {
    "key": "W-DE2",
@@ -350,7 +373,8 @@
    "source": "BetrVG §87(1) Nr. 6",
    "when": "processes performance",
    "what": "A works agreement; without it the system cannot lawfully be used. Courts read 'able to' broadly, so systems that log identifiable use may also need one",
-   "timing": "Before introduction"
+   "timing": "Before introduction",
+   "min_staff": 0
   },
   {
    "key": "W-DE3",
@@ -359,7 +383,8 @@
    "source": "BetrVG §95(1); (2a) where AI helps draw them up",
    "when": "selects",
    "what": "Works council consent to the selection criteria the system applies",
-   "timing": "Before use in hiring, transfer or dismissal decisions"
+   "timing": "Before use in hiring, transfer or dismissal decisions",
+   "min_staff": 0
   },
   {
    "key": "W-DE4",
@@ -368,7 +393,8 @@
    "source": "BetrVG §80(3)",
    "when": "in the country",
    "what": "An expert, agreed with the employer as to person, subject and cost; for AI its necessity is presumed",
-   "timing": "When the works council assesses the system"
+   "timing": "When the works council assesses the system",
+   "min_staff": 0
   },
   {
    "key": "W-ES1",
@@ -377,7 +403,8 @@
    "source": "Estatuto de los Trabajadores art. 64.4.d",
    "when": "affects work",
    "what": "The parameters, rules and instructions the system is based on, to the works council",
-   "timing": "With the periodicity that applies; before use is the prudent reading"
+   "timing": "With the periodicity that applies; before use is the prudent reading",
+   "min_staff": 0
   },
   {
    "key": "W-PL1",
@@ -386,7 +413,8 @@
    "source": "Kodeks pracy art. 22³ §4 with art. 22² §§6-10",
    "when": "monitors",
    "what": "Allowed only where needed for full use of working time and proper use of work tools; purpose, scope and method in the workplace rules",
-   "timing": "At least two weeks before it starts; new hires in writing before they start"
+   "timing": "At least two weeks before it starts; new hires in writing before they start",
+   "min_staff": 0
   },
   {
    "key": "W-FR1",
@@ -395,7 +423,8 @@
    "source": "Code du travail L2312-38 al. 1-2, L2312-8 II 4°, L2315-94 2°",
    "when": "in the country",
    "what": "In undertakings with at least 50 employees (L2312-1): inform the CSE before using methods or techniques that help recruit candidates and before introducing automated personnel management processing; consult it on the introduction of new technologies, with precise written information and enough time (L2312-15); it may appoint an expert",
-   "timing": "Before use; consultation while the CSE's opinion can still be taken into account"
+   "timing": "Before use; consultation while the CSE's opinion can still be taken into account",
+   "min_staff": 50
   },
   {
    "key": "W-FR2",
@@ -404,7 +433,8 @@
    "source": "Code du travail L2312-38 al. 3, L2312-37 1°, L1121-1",
    "when": "monitors",
    "what": "Inform and consult the CSE before deciding to use means or techniques that allow employees' activity to be monitored; any restriction of rights must be justified by the task and proportionate to its aim",
-   "timing": "Before the decision to implement"
+   "timing": "Before the decision to implement",
+   "min_staff": 50
   },
   {
    "key": "W-FR3",
@@ -413,7 +443,8 @@
    "source": "Code du travail L1221-8, L1221-9, L1222-3, L1222-4",
    "when": "in the country",
    "what": "Candidates expressly told of the recruitment methods and techniques used on them, employees of the evaluation methods; no personal information collected by a device not brought to their knowledge first; methods relevant to their purpose; results confidential",
-   "timing": "Before the method is used on the person"
+   "timing": "Before the method is used on the person",
+   "min_staff": 0
   },
   {
    "key": "W-NL1",
@@ -422,7 +453,8 @@
    "source": "WOR art. 25(1)(k), (2)-(6)",
    "when": "in the country",
    "what": "In undertakings with at least 50 persons (art. 2): submit the proposed decision in writing with its reasons and expected consequences for staff; if the decision departs from the advice, wait a month before carrying it out",
-   "timing": "Early enough for the advice to influence the decision materially"
+   "timing": "Early enough for the advice to influence the decision materially",
+   "min_staff": 50
   },
   {
    "key": "W-NL2",
@@ -431,7 +463,8 @@
    "source": "WOR art. 27(1)(g), (k), (l), (5)",
    "when": "on employees",
    "what": "Consent to the arrangement on processing and protecting staff personal data (k), on facilities able to observe or check attendance, behaviour or performance (l) and on staff assessment (g); a decision taken without consent or the cantonal court's permission is void if the works council invokes it in writing within a month",
-   "timing": "Before the arrangement is adopted or changed"
+   "timing": "Before the arrangement is adopted or changed",
+   "min_staff": 50
   },
   {
    "key": "W-NL3",
@@ -440,7 +473,8 @@
    "source": "WOR art. 27(1)(e), (5)",
    "when": "selects",
    "what": "Consent to an arrangement on hiring, dismissal or promotion policy, which the system's selection criteria put into practice; without it the decision can be declared void",
-   "timing": "Before use in hiring or promotion"
+   "timing": "Before use in hiring or promotion",
+   "min_staff": 50
   },
   {
    "key": "W-IE1",
@@ -449,7 +483,8 @@
    "source": "Employees (Provision of Information and Consultation) Act 2006, s. 4, 7, 10, Schedule 1 para. 3(c)",
    "when": "changes work organisation",
    "what": "In undertakings with at least 50 employees that have an information and consultation arrangement (agreed, or the Standard Rules after a request by 10% of employees): information and consultation on decisions likely to lead to substantial changes in work organisation. Without one, Irish law adds no general duty; Art. 26(7) still applies to high-risk systems",
-   "timing": "Under the arrangement; before the decision is the prudent reading"
+   "timing": "Under the arrangement; before the decision is the prudent reading",
+   "min_staff": 50
   },
   {
    "key": "W-AT1",
@@ -458,7 +493,8 @@
    "source": "ArbVG §91(2), §92(1)",
    "when": "on employees",
    "what": "Tell the works council what kinds of employee personal data are recorded automatically and which processing and transfers are planned; on request let it check their basis; discuss it in the joint consultations",
-   "timing": "Before processing starts"
+   "timing": "Before processing starts",
+   "min_staff": 5
   },
   {
    "key": "W-AT2",
@@ -467,7 +503,8 @@
    "source": "ArbVG §96a(1) Z 1-2, (2)",
    "when": "on employees",
    "what": "Consent to systems that process employees' personal data beyond general personal details and qualifications, unless the use goes no further than duties under law, collective rules or the contract, and to systems for assessing employees; the conciliation board can replace a refused consent",
-   "timing": "Before introduction: without consent the measure has no legal effect"
+   "timing": "Before introduction: without consent the measure has no legal effect",
+   "min_staff": 5
   },
   {
    "key": "W-AT3",
@@ -476,7 +513,8 @@
    "source": "ArbVG §96(1) Z 3, (2)",
    "when": "monitors",
    "what": "Consent to control measures and technical systems for monitoring employees that touch human dignity; no body can replace it, and a works agreement without a term can be ended at any time",
-   "timing": "Before introduction: without consent the measure has no legal effect"
+   "timing": "Before introduction: without consent the measure has no legal effect",
+   "min_staff": 5
   },
   {
    "key": "W-BE1",
@@ -485,7 +523,8 @@
    "source": "CCT n° 39 of 13 December 1983, art. 1-6",
    "when": "changes work organisation",
    "what": "In undertakings with on average at least 50 workers, where at least 50% and 10 workers of the categories affected see their work change: written information on the technology, why it is introduced and its social consequences, and consultation of the works council or, failing that, the union delegation; failing that, dismissals linked to the technology are barred and cost three months' pay",
-   "timing": "At the latest three months before implementation starts"
+   "timing": "At the latest three months before implementation starts",
+   "min_staff": 50
   },
   {
    "key": "W-BE2",
@@ -494,7 +533,8 @@
    "source": "CCT n° 81 of 26 April 2002, art. 5, 7, 8",
    "when": "monitors",
    "what": "Monitoring of network communication data only for the four purposes listed, stated explicitly; inform the works council (failing that the prevention committee, the union delegation or the workers) and each worker concerned of every aspect of the monitoring",
-   "timing": "Before the monitoring system is installed"
+   "timing": "Before the monitoring system is installed",
+   "min_staff": 0
   }
  ],
  "vendor_questions": [
@@ -732,5 +772,105 @@
    "(c)",
    "(d)"
   ]
+ },
+ "authorities": {
+  "IT": {
+   "en": "ACN, the national cybersecurity agency",
+   "it": "ACN, Agenzia per la cybersicurezza nazionale"
+  },
+  "PL": {
+   "en": "KRiBSI, the AI Commission (Act of 3 July 2026)",
+   "it": "KRiBSI, la Commissione per l'IA (legge del 3 luglio 2026)"
+  },
+  "DE": {
+   "en": "Bundesnetzagentur",
+   "it": "Bundesnetzagentur"
+  },
+  "ES": {
+   "en": "AESIA; its formal designation is pending",
+   "it": "AESIA; la designazione formale è in attesa"
+  },
+  "FR": {
+   "en": "Not designated yet; the DGCCRF is the contact point",
+   "it": "Non ancora designata; il punto di contatto è la DGCCRF"
+  },
+  "NL": {
+   "en": "Not designated yet; the RDI is the contact point",
+   "it": "Non ancora designata; il punto di contatto è la RDI"
+  },
+  "IE": {
+   "en": "Workplace Relations Commission",
+   "it": "Workplace Relations Commission"
+  },
+  "AT": {
+   "en": "Not designated yet",
+   "it": "Non ancora designata"
+  },
+  "BE": {
+   "en": "Not designated yet",
+   "it": "Non ancora designata"
+  }
+ },
+ "change_types": {
+  "architecture": {
+   "significant": "Yes",
+   "makes_provider": true,
+   "prohibited": false,
+   "basis": "Recital 128's own example; Art. 3(23)"
+  },
+  "new_inputs": {
+   "significant": "Judgement",
+   "makes_provider": true,
+   "prohibited": false,
+   "basis": "Art. 3(23): significant if it affects compliance with Section 2, data governance (Art. 10) first; assume it does until the provider shows otherwise"
+  },
+  "predetermined_update": {
+   "significant": "No",
+   "makes_provider": false,
+   "prohibited": false,
+   "basis": "Art. 43(4), recital 128; for a legacy system, read against the provider's change plan (interpretation)"
+  },
+  "maintenance": {
+   "significant": "No",
+   "makes_provider": false,
+   "prohibited": false,
+   "basis": "Art. 3(23): compliance and purpose unaffected"
+  },
+  "configuration": {
+   "significant": "No",
+   "makes_provider": false,
+   "prohibited": false,
+   "basis": "Use in accordance with the instructions (Art. 26(1)) is not a modification"
+  },
+  "rollout": {
+   "significant": "No",
+   "makes_provider": false,
+   "prohibited": false,
+   "basis": "Not a design change; national rules on telling the workers apply in the new country"
+  },
+  "new_purpose": {
+   "significant": "Yes",
+   "makes_provider": true,
+   "prohibited": false,
+   "basis": "Art. 3(23): 'results in a modification to the intended purpose'; recital 177; Art. 25(1)(b)"
+  },
+  "employer_retrain": {
+   "significant": "Yes",
+   "makes_provider": true,
+   "prohibited": false,
+   "basis": "Art. 3(23) and 25(1)(b): not foreseen by the provider, affects accuracy and data governance"
+  },
+  "repurpose_to_high_risk": {
+   "significant": "Yes",
+   "makes_provider": true,
+   "prohibited": false,
+   "basis": "Art. 25(1)(c): the system becomes high-risk and the employer its provider"
+  },
+  "emotion_feature": {
+   "significant": "Yes",
+   "makes_provider": false,
+   "prohibited": true,
+   "basis": "Art. 5(1)(f): prohibited at work since 2 February 2025, whatever the timetable"
+  }
  }
 }

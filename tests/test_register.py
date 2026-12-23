@@ -156,3 +156,10 @@ def test_every_rule_question_and_module_has_a_known_condition():
         register.asks(cond, x, MINIMAL)
     for _k, _m, _w, cond, _x in LITERACY:
         register.applies(cond, x, MINIMAL)
+
+
+def test_italy_wants_a_person_to_take_the_final_decision():
+    hiring = s(in_it="Yes", annex_iii="4(b)", profiling="Yes", decides_about_people="Yes")
+    assert register.triggers("decides about people", "IT", hiring, HIGH_RISK)
+    assert not register.triggers("decides about people", "IT", {**hiring, "decides_about_people": "No"}, HIGH_RISK)
+    assert not register.triggers("decides about people", "IT", {**hiring, "in_it": "No"}, HIGH_RISK)

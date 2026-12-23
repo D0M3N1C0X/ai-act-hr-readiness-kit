@@ -121,7 +121,8 @@ def write() -> dict:
         f"are used; in Spain it is owed the parameters of {rule['W-ES1']}; in Italy "
         f"{plural(rule['W-IT1'], 'fully automated system needs', 'fully automated systems need')} a written notice to "
         f"each worker and the unions, and {plural(rule['W-IT2'], 'monitoring tool needs', 'monitoring tools need')} a "
-        f"union agreement; in Poland {plural(rule['W-PL1'], 'monitoring tool needs', 'monitoring tools need')} two "
+        f"union agreement, and since 23 October 2026 a person has to take the final decision for {rule['W-IT3']} "
+        f"systems that decide about people, or it is void (D.lgs. 179/2026, art. 41); in Poland {plural(rule['W-PL1'], 'monitoring tool needs', 'monitoring tools need')} two "
         "weeks' notice.")
     add("")
 
@@ -268,6 +269,13 @@ def write() -> dict:
     add("- **Applicant-only systems and Italy's notice.** Art. 1-bis of D.lgs. 152/1997 informs the worker, so the "
         "register leaves out systems used only on applicants, such as ad targeting; candidates who are hired are told "
         "at hiring. A cautious employer tells them anyway.")
+    s06 = systems.loc["S06"]
+    add(f"- **Italy's new decree bites on the {lower(s06['system'])}.** Since 23 October 2026 the final decisions on "
+        "hiring, changing or ending the relationship, on discipline and on performance evaluation cannot be taken by "
+        "automated processing alone, whatever the worker agreed to, and one taken that way is void (D.lgs. 179/2026, "
+        "art. 41). The scheduler publishes shifts with no one approving them: whether a shift is a decision that "
+        "*changes the relationship* is open, so the register flags it and the safe answer is a named person who "
+        "approves the roster in Milan. Selecting candidates is expressly not a final decision; hiring one is.")
     add("- **Data protection law does not wait for 2027.** A data protection impact assessment is already owed for "
         "high-risk processing of employees' data (GDPR Art. 35); from December 2027 the AI Act adds that it must use "
         "the provider's information (Art. 26(9)). For fully automated systems, GDPR Art. 22 already limits decisions "
@@ -416,7 +424,11 @@ def write() -> dict:
         "to the body that already hears employment complaints, the Workplace Relations Commission, which also "
         "enforces the ban on emotion recognition at work; Germany and Poland put them under one general authority; "
         "Italy gives market surveillance to ACN and adds a duty of its own: the employer tells the worker that AI is "
-        "used (Law 132/2025, art. 11), which the register's Italian notice already covers.")
+        "used (Law 132/2025, art. 11). Its decree of 7 October 2026 (D.lgs. 179/2026) adds three more, all in the "
+        "register: a person takes the final decisions on the employment relationship (art. 41), the health and safety "
+        "risk assessment covers AI that affects how work is done (art. 42), and fines for breaking the AI Act's "
+        "employer duties reach €15 million or 3% of turnover, €1 million or 0.5% for the explanation and the "
+        "fundamental rights assessment (art. 23).")
     add("- **France, the Netherlands, Austria and Belgium have designated no one yet,** and Spain only its agency's "
         "statute: its governance bill lapsed when the Cortes were dissolved in October 2026. The Commission's list "
         "shows France, the Netherlands and Spain with a contact point still pending, Austria and Belgium with none. "
@@ -474,7 +486,8 @@ def write() -> dict:
     add("3. **Open the works council agenda in Munich** with the information and co-determination items, and send the "
         "Spanish works council the parameters of the systems that affect work.")
     add("4. **Send the Italian notices** for the fully automated systems and settle the agreement for the monitoring "
-        "tool; give the Polish notice two weeks before any new monitoring.")
+        "tool; name the person who takes the final decision for each system that decides about people in Milan, and "
+        "add the systems that affect work to the health and safety risk assessment; give the Polish notice two weeks before any new monitoring.")
     add(f"5. **Put AI literacy on record**: run the {sum(lit.values())} module-system pairs of the literacy plan and "
         "keep who took which, when, with what material.")
     add(f"6. **Send the supplier questionnaire**: {sum(q.values())} questions, starting with the instructions for use "

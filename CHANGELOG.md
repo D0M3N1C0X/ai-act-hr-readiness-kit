@@ -2,6 +2,34 @@
 
 What changed in each release. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.0] - Unreleased
+
+The browser tool becomes a product: from the list of systems to a plan and its documents.
+
+### Added
+
+- **A workspace with seven stops** (`web/`): systems, result, countries, plan, changes, registers, documents. Sixteen
+  usual kinds of tool suggest their answers, marked as suggestions; whether a tool infers emotions is always asked.
+- **Documents from the answers**: management report, notice for each of nine countries (in Italian for Italy), supplier
+  questions, impact assessment, oversight assignment, literacy plan and the reply to a request for an explanation in
+  Word; an Excel register that loads back; a calendar file.
+- **An encrypted working file** (AES-256-GCM, key from a password) and a copy of the page that works offline.
+- **Italy's D.lgs. 7 October 2026 n. 179**, in force since 23 October 2026, which the recheck of 3 December had missed:
+  a person takes the final decision on employment (art. 41, rule W-IT3), and AI enters the risk assessment (art. 42,
+  rule W-IT4). In the register, the workbook, the report, the brief and the notice.
+- Browser tests of the whole path and of both languages; every link of the published site is checked before a deploy.
+
+### Changed
+
+- **A blank answer is no longer read as "No"**: a system with open questions is listed, not classified.
+- The tool no longer keeps the systems in the browser's storage. What an earlier version kept is brought in once.
+- Change control reads systems that are not high-risk, and new ones already under the rules, instead of assuming a
+  grace period for all.
+
+### Fixed
+
+- Lists saved by Excel in its own encoding lost their accented letters.
+
 ## [1.3.0] - 2026-12-21
 
 ### Added
