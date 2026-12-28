@@ -260,7 +260,8 @@ def write() -> dict:
         "or pay, the system would move into Annex III 4(b).")
     add("- **The right to an explanation (Art. 86)** is in a chapter that applies from August 2026, but it attaches to "
         "decisions based on high-risk Annex III systems, a classification that applies from December 2027. The "
-        "register dates it with the high-risk duties; the reading should be confirmed. It also applies only where "
+        "register dates it with the high-risk duties, and the registration of Art. 49 with them for the same reason; the "
+        "reading should be confirmed. It also applies only where "
         "Union law gives no such right already (Art. 86(3)), and GDPR Art. 15(1)(h) and 22 often do.")
     add("- **Systems already in use and Article 111(2).** The grace period follows the type and model, not the "
         "employer's installation (recital 39 of Reg. 2026/1744): a system on the market before 2 December 2027 stays "

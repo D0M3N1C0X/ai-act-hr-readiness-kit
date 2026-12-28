@@ -39,7 +39,8 @@ Netherlands, Ireland, Austria or Belgium too.
 > AI systems are invented to cover the cases an HR function meets. The AI Act and the Omnibus were read in the
 > Official Journal, the national rules on the official legal databases or their open-data services, each with its
 > status in the [verification register](docs/verification.md): AI Act, Regulation (EU) 2024/1689, as amended by
-> Regulation (EU) 2026/1744; last checked on 3 December 2026. **Not a certification, and not legal advice.**
+> Regulation (EU) 2026/1744. Its dates, employer duties and fines, and Italy's AI rules, were last checked on
+> 28 December 2026. **Not a certification, and not legal advice.**
 
 ## The answer, for the HR director
 
@@ -113,7 +114,8 @@ your own disk, encrypted with your password.
 - **Boundary cases are named, not hidden.** Shift scheduling is high-risk because it uses past attendance; without it,
   it might not be. Learning recommendations are minimal only while they do not feed promotion or pay.
 - **The right to an explanation is dated with the high-risk duties.** Article 86 applies from August 2026, but it
-  attaches to a classification that applies from December 2027; the reading is flagged.
+  attaches to a classification that applies from December 2027; the reading is flagged. The same goes for registering
+  the use of a system (Article 49).
 - **A prohibited system is stopped, not notified.** It triggers no information duty: the notices are for systems that
   stay.
 - **An assessment nobody asked for.** A private employer owes no fundamental rights impact assessment; the kit drafts

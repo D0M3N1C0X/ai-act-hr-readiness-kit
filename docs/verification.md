@@ -2,8 +2,8 @@
 
 Every legal statement the kit relies on, where it comes from, and how far it has been checked. Read on
 **24 October 2026**; the statements added in version 1.2.0 (A20 onwards, France, the Netherlands, Ireland, Austria,
-Belgium) on **6 November 2026**; the K rows and the recheck on **3 December 2026**; Italy's D.lgs. 179/2026 (I06-I10), the draft assessment template
-and the authorities list on **23 December 2026**. EUR-Lex, Légifrance and the RIS refuse automated reads, so those texts were read
+Belgium) on **6 November 2026**; the K rows on **3 December 2026**; the recheck on **28 December 2026** of Articles 26, 27, 49, 86,
+99, 111 and 113, Italy's Law 132/2025 art. 11 and D.lgs. 179/2026, the draft assessment template and the authorities list. EUR-Lex, Légifrance and the RIS refuse automated reads, so those texts were read
 through the official open-data services of the same publishers, named in each row.
 
 **Status key**
@@ -30,11 +30,11 @@ through the official open-data services of the same publishers, named in each ro
 | A08 | An employer that develops a high-risk system and puts it into service for its own use is its provider | Art. 3(3), 3(11) ("putting into service" includes supply for own use), Art. 16 | Verified |
 | A09 | The fundamental rights impact assessment is owed by public bodies, private entities providing public services, and deployers of Annex III 5(b)-(c) systems | Art. 27(1) | Verified |
 | A10 | Providers of systems that interact with people inform them they are interacting with an AI; deployers of emotion recognition systems inform the persons exposed. Art. 50(1) is the provider's duty; the employer checks it in the contract | Art. 50(1), (3) | Verified |
-| A11 | A person subject to a decision based on a high-risk Annex III system with legal or similarly significant effects may obtain an explanation of the system's role | Art. 86(1) | Verified · date of application: Interpretation, see method |
-| A12 | Fines: up to €35 million or 7% of worldwide turnover for prohibited practices; up to €15 million or 3% for deployer and transparency obligations | Art. 99(3)-(4) | Verified |
+| A11 | A person subject to a decision based on a high-risk Annex III system with legal or similarly significant effects may obtain an explanation of the system's role | Art. 86(1), read again 28 December 2026: not amended, and outside the sections Art. 113(c) postpones | Verified · date of application: Interpretation, see method |
+| A12 | Fines: up to €35 million or 7% of worldwide turnover for prohibited practices; up to €15 million or 3% for deployer and transparency obligations. For SMEs, start-ups included, each fine is capped at the lower of the two; for small mid-caps so are the second and the one for wrong information | Art. 99(3)-(6); 99(6a) added by Reg. 2026/1744, Art. 1(38) | Verified |
 | A13 | Regulation (EU) 2026/1744 (Digital Omnibus on AI) of 8 July 2026, OJ L of 24 July 2026, in force 27 July 2026 | [OJ L 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744); [Commission](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force) | Verified |
 | A14 | Chapter III Sections 1-3 (Articles 6 to 27) apply from 2 December 2027 for Annex III systems, and from 2 August 2028 for Annex I | Art. 113(c) as amended by Reg. 2026/1744, Art. 1(40) | Verified |
-| A15 | Chapters I and II (Articles 1 to 5) apply from 2 February 2025; penalties and governance from 2 August 2025, so fines for prohibited practices are enforceable from then; Articles 102-110 from 27 July 2026; the rest, Article 50 included, from 2 August 2026 | Art. 113, as amended | Verified |
+| A15 | Chapters I and II (Articles 1 to 5) apply from 2 February 2025, except the prohibitions the Omnibus added (Art. 5(1)(ba) and (bb), from 2 December 2026); penalties and governance from 2 August 2025, so fines for prohibited practices are enforceable from then; Articles 102-110 from 27 July 2026; the rest, Article 50 included, from 2 August 2026 | Art. 113, as amended | Verified |
 | A18 | A high-risk system placed on the market or put into service before 2 December 2027 falls under the Regulation only if, from that date, its design changes significantly; the type and model is decisive, not the individual unit | Art. 111(2) as replaced by Reg. 2026/1744, Art. 1(39); recital 39 | Verified |
 | A19 | The right to an explanation applies only where Union law does not already provide it | Art. 86(3) | Verified |
 | A16 | AI literacy, as replaced: providers and deployers "take measures to support" the AI literacy of their staff, without having to guarantee any specific level | Art. 4 as replaced by Reg. 2026/1744, Art. 1(5) | Verified |
@@ -52,14 +52,14 @@ through the official open-data services of the same publishers, named in each ro
 | N-AI2 | Germany: the Bundesnetzagentur is the market surveillance authority unless the KI-MIG provides otherwise; an independent chamber covers Annex III points 1 (in part), 6, 7, 8; the act entered into force the day after promulgation on 28 July 2026 | [BGBl. 2026 I Nr. 223](https://www.recht.bund.de/bgbl/1/2026/223/regelungstext.pdf), Art. 1 § 2(1), (5), § 8; final article | Verified |
 | N-AI3 | Spain: AESIA was created by Real Decreto 729/2023 to act as the national AI supervisory authority; no act designating market surveillance authorities under Art. 70 was found in the BOE's consolidated legislation | [BOE-A-2023-18911](https://www.boe.es/buscar/act.php?id=BOE-A-2023-18911); BOE open-data search, 25 November 2026 | Verified · absence of a designation act checked in consolidated legislation only |
 | N-AI4 | Ireland: the Workplace Relations Commission is the market surveillance authority for Annex III point 4 and for Art. 5(1)(f) outside education; the Minister is the single point of contact | [S.I. 366/2025](https://www.irishstatutebook.ie/eli/2025/si/366/made/en/print) reg. 6; [S.I. 405/2026](https://www.irishstatutebook.ie/eli/2026/si/405/made/en/print), Schedules 2 and 3 | Verified |
-| N-AI5 | Italy: Law no. 132/2025 on AI (GU no. 223 of 25 September 2025, in force 10 October 2025) designates AgID and ACN as national AI authorities: AgID notifying authority, ACN market surveillance authority and single point of contact, Banca d'Italia, CONSOB and IVASS keeping market surveillance for finance; the employer informs the worker of AI use as art. 1-bis of D.lgs. 152/1997 provides; an observatory on AI at work at the Ministry of Labour | [Gazzetta Ufficiale no. 223, 25 September 2025](https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/sg), original text, arts. 11(2), (6), (8), 12, 20(1)-(4), read 2 December 2026; entry into force from the GU and Normattiva header | Verified · original text; Normattiva records an update published 26 June 2026, not read |
+| N-AI5 | Italy: Law no. 132/2025 on AI (GU no. 223 of 25 September 2025, in force 10 October 2025) designates AgID and ACN as national AI authorities: AgID notifying authority, ACN market surveillance authority and single point of contact, Banca d'Italia, CONSOB and IVASS keeping market surveillance for finance; the employer informs the worker of AI use as art. 1-bis of D.lgs. 152/1997 provides; an observatory on AI at work at the Ministry of Labour | [Gazzetta Ufficiale no. 223, 25 September 2025](https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/sg), original text, arts. 11(2), (6), (8), 12, 20(1)-(4), read 2 December 2026; entry into force from the GU and Normattiva header | Verified · original text; the update of 26 June 2026 (D.L. 107/2026, art. 14) changes only art. 24, on delegated powers; art. 11 has never been amended (Normattiva, 28 December 2026) |
 | N-AI6 | Netherlands: the draft Uitvoeringswet AI-verordening was in public consultation from 20 April to 1 June 2026 | Secondary sources | Secondary · draft |
 | N-AI7 | Spain: the Cortes Generales were dissolved on 5 October 2026 and elections called for 29 November 2026; bills before them lapse | [BOE-A-2026-20742](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742), Real Decreto 806/2026, arts. 1-2 | Verified · that the AI governance bill was among them is from secondary sources |
 | N-AI8 | The Commission's list of AI Act single points of contact names the DGCCRF (France), the RDI (Netherlands) and AESIA (Spain), each with national designation still pending, and no one for Austria or Belgium | [European Commission, market surveillance authorities under the AI Act](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act), last updated 25 November 2026, read 2 December 2026 | Verified · a list, not the national acts |
 | A24 | The Commission's draft guidelines on high-risk classification under Art. 6(5), published for consultation in May 2026 | Secondary reports of the draft | Not read in this session · not used |
 | A20 | The fundamental rights impact assessment covers six elements: the deployer's processes, the period and frequency of use, the categories of people affected, the specific risks of harm using the provider's Article 13 information, the human oversight measures, and the measures if the risks materialise with governance and complaint mechanisms; it applies to first use and is updated when an element changes; results are notified to the market surveillance authority | Reg. 2024/1689, Art. 27(1)-(3), read in the [Official Journal text on the Publications Office](https://publications.europa.eu/resource/celex/32024R1689) | Verified |
 | A21 | Reg. 2026/1744 replaces Art. 27(4): where the DPIA already meets an obligation of Art. 27, the deployer may cross-refer to its relevant sections or include them; and Art. 27(5): the AI Office's questionnaire template gives that possibility | Reg. 2026/1744, Art. 1(13), [OJ text on the Publications Office](https://publications.europa.eu/resource/celex/32026R1744) | Verified |
-| A22 | Deployers that are public authorities register themselves, select the system and register its use in the EU database before using an Annex III high-risk system, and may not use a system that is not registered | Art. 26(8), 49(3) | Verified |
+| A22 | Deployers that are public authorities register themselves, select the system and register its use in the EU database before using an Annex III high-risk system, and may not use a system that is not registered | Art. 26(8), 49(3) | Verified · date of application of Art. 49: Interpretation, see method |
 | A23 | Providers and deployers of high-risk systems intended to be used by public authorities comply by 2 August 2030, whatever their design changes | Art. 111(2) as replaced by Reg. 2026/1744, Art. 1(39) | Verified · applied to a "public body" deployer: Interpretation |
 | A24 | The instructions for use contain at least: the provider's identity; the characteristics, capabilities and limitations of performance, including accuracy and its metrics, foreseeable risks, explanation capabilities, performance on specific groups and input data specifications; pre-determined changes; human oversight measures; resources and lifetime; log mechanisms | Art. 13(3)(a)-(f) | Verified |
 | A25 | Providers of high-risk systems carry out the conformity assessment, draw up the EU declaration of conformity, affix the CE marking and register in the EU database; a provider that finds an Annex III system not high-risk under Art. 6(3) registers it too | Art. 16(f)-(i), 49(1)-(2) | Verified · Reg. 2026/1744 simplifies the Annex VIII content of the Art. 49(2) registration (recital read, Annex not read) |
@@ -97,19 +97,36 @@ Read on **3 December 2026** in the Official Journal texts served by the Publicat
 
 ## Rechecked on 23 December 2026
 
-A partial recheck: the rows above keep the date of 3 December 2026 unless named here.
+A partial recheck, completed on 28 December 2026 (below).
 
 - **Italy's D.lgs. 7 October 2026 no. 179** was missing from the kit: in force since 23 October 2026, it is now rules
   W-IT3 and W-IT4 and rows I06-I10. No amendment to L. 132/2025 art. 11 or D.lgs. 152/1997 art. 1-bis was found in it.
 - **Reg. 2026/1744** was read again in the Official Journal text up to its Art. 1(25): new Art. 4, 25(2), 27(4)-(5) and
   43(3) as stated here; Art. 5(1)(f), 6(3)-(4) and 27(1) not amended. Its recital 40 confirms 2 December 2027.
 - **The AI Office's template for the fundamental rights impact assessment** was published as a draft on 16 November
-  2026, open to comments until 15 January 2027. Its seven headings are known from secondary sources only (law firms' and
-  consultants' notes); the browser tool's draft follows them and says so. The final template replaces it.
+  2026, open to comments until 15 January 2027. Its headings were first taken from secondary sources. The final template replaces it.
 - **Commission guidelines on high-risk classification:** still the draft of 19 May 2026 (secondary sources). Their HR
   examples agree with the register's classes; not used as a source.
 - **The Commission's list of authorities**, last updated 25 November 2026, is unchanged for the nine countries. For
   Ireland it now names the AI Office of Ireland (Oifig IS na hÉireann) as contact point.
+
+## Rechecked on 28 December 2026
+
+Read in full on the official sites, against every statement of the kit that relies on them. No rule, class or date changed.
+
+- **AI Act, Articles 26, 27, 49, 86, 99, 111 and 113**, in the Official Journal text, with every point of Reg. 2026/1744
+  that touches them: Art. 1(13), (38), (39) and (40). Articles 26, 49 and 86 are not amended. New in the register: the
+  lower cap on fines for small mid-caps (A12) and the later date of the two added prohibitions (A15).
+- **Articles 49 and 86 lie outside Chapter III, Sections 1 to 3**, the part Article 113(c) postpones to 2 December 2027,
+  so on the letter of the text they apply from 2 August 2026. The kit dates both with the high-risk class they depend
+  on: an interpretation, named in the method and the report.
+- **D.lgs. 179/2026, articles 23, 41 and 42**, on Normattiva: in force 23 October 2026, no amendment or correction
+  listed. The wording matches rows I06-I09. **Law 132/2025, art. 11**: still the original text.
+- **The AI Office's [draft template](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act)**
+  for the fundamental rights impact assessment, published 16 November 2026, read in full. The tool's draft now has its
+  seven sections and asks what it asks: first use or update, people consulted, rights and groups touched by each risk,
+  how a risk would be noticed, how complaints are handled. The Commission has not adopted it.
+- **The Commission's list of contact points**, last updated 25 November 2026: unchanged for the nine countries.
 
 ## Italy
 
@@ -119,10 +136,10 @@ A partial recheck: the rows above keep the date of 3 December 2026 unless named 
 | I02 | Employers inform workers of the use of AI in the cases and in the manner of art. 1-bis | [L. 132/2025, art. 11(2)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art11); in force 10 October 2025 | Verified · whether it widens the "fully automated" limit: Interpretation |
 | I03 | Any change to the information already given that alters working conditions is notified in writing at least 24 hours before | D.lgs. 152/1997 art. 1-bis co. 5 | Verified |
 | I04 | Tools that allow remote monitoring may be used only for organisational and production needs, safety or protection of company assets, after an agreement with the union representatives or, failing that, authorisation by the labour inspectorate; tools used to perform the work and attendance records are exempt; the data are usable only with adequate information to workers and under data protection law | [Statuto dei lavoratori, art. 4](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art4), co. 1-3 | Verified |
-| I06 | Final decisions on establishing, changing or ending the employment relationship, disciplinary measures and performance evaluations may not be taken solely on the basis of automated processing; they are reserved to a natural person with effective and autonomous power, and the worker's consent is no exception. Searching for and selecting candidates, not admitting one to the next stage included, are not final decisions | D.lgs. 7 October 2026 no. 179, art. 41(1); act, title and dates on [Normattiva](https://www.normattiva.it/eli/id/2026/10/08/26G00200/ORIGINAL) (GU no. 234 of 8 October 2026, in force 23 October 2026) | Official text, read in a reproduced print on 23 December 2026 |
-| I07 | Before the processing starts the employer gives the information of art. 1-bis of D.lgs. 152/1997; on request, a natural person explains the decision intelligibly, with the AI's influence on it and the main parameters; no deadline is set. Dismissals and decisions taken in breach of paragraph 1 are void | D.lgs. 179/2026, art. 41(3)-(4) | Official text, read in a reproduced print · whether paragraph 3 widens art. 1-bis beyond fully automated systems: open |
-| I08 | AI systems that affect the organisation, pace or manner of work or safety decisions are assessed in the art. 28 D.lgs. 81/2008 risk assessment; workers are informed and trained on the risks specific to AI | D.lgs. 179/2026, art. 42(2)-(3) | Official text, read in a reproduced print |
-| I09 | Fines: Art. 5 up to €35 million or 7% of turnover; Art. 16, 22-26, 50, 73 and 80 up to €15 million or 3%; wrong information up to €7.5 million or 1%; Art. 27 and 86 up to €1 million or 0.5%; for SMEs the lower amount applies (AI Act Art. 99(6)) | D.lgs. 179/2026, art. 23 | Official text, read in a reproduced print |
+| I06 | Final decisions on establishing, changing or ending the employment relationship, disciplinary measures and performance evaluations may not be taken solely on the basis of automated processing; they are reserved to a natural person with effective and autonomous power, and the worker's consent is no exception. Searching for and selecting candidates, not admitting one to the next stage included, are not final decisions | D.lgs. 7 October 2026 no. 179, art. 41(1); act, title and dates on [Normattiva](https://www.normattiva.it/eli/id/2026/10/08/26G00200/ORIGINAL) (GU no. 234 of 8 October 2026, in force 23 October 2026) | Verified on Normattiva, 28 December 2026: no amendment or correction listed |
+| I07 | Before the processing starts the employer gives the information of art. 1-bis of D.lgs. 152/1997; on request, a natural person explains the decision intelligibly, with the AI's influence on it and the main parameters; no deadline is set. Dismissals and decisions taken in breach of paragraph 1 are void | D.lgs. 179/2026, art. 41(3)-(4) | Verified on Normattiva, 28 December 2026 · whether paragraph 3 widens art. 1-bis beyond fully automated systems: open |
+| I08 | AI systems that affect the organisation, pace or manner of work or safety decisions are assessed in the art. 28 D.lgs. 81/2008 risk assessment; workers are informed and trained on the risks specific to AI | D.lgs. 179/2026, art. 42(2)-(3) | Verified on Normattiva, 28 December 2026 |
+| I09 | Fines: Art. 5 up to €35 million or 7% of turnover; Art. 16, 22-26, 50, 73 and 80 up to €15 million or 3%; wrong information up to €7.5 million or 1%; Art. 27 and 86 up to €1 million or 0.5%; for SMEs the lower amount applies (AI Act Art. 99(6)) | D.lgs. 179/2026, art. 23(1)-(4), (7) | Verified on Normattiva, 28 December 2026 |
 | I10 | Art. 41 is read as reaching every system that decides about people, hiring decisions included; art. 42 every system that monitors workers, or is used on employees and high-risk | `WORKER_RULES`, W-IT3 and W-IT4 | Interpretation |
 | I05 | Art. 1-bis informs "il lavoratore"; systems used only on applicants who are never hired are left out of the register's count | D.lgs. 152/1997 art. 1-bis co. 1 | Interpretation |
 
@@ -235,6 +252,7 @@ agreements: [CCT n° 39](https://cnt-nar.be/sites/default/files/documents/CCT-CO
   covered.
 - Ireland's national law implementing the AI Act, and any duty it adds, was not found in the sources read; its status
   should be checked before the Irish section is relied on.
-- The AI Office's Article 27(5) questionnaire template and the Commission's practical examples for Article 4 were not
-  read; where they exist they shape the FRIA drafts and the literacy plan.
+- The AI Office's Article 27(5) template is a draft, open to comments until 15 January 2027; the final one replaces the
+  headings used here. The Commission's practical examples for Article 4 were not read.
+- Corrigenda to the two EU regulations were not looked for.
 - Thresholds of size in the new countries are stated, not computed: the register holds no headcount there.

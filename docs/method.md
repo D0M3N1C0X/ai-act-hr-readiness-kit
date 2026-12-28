@@ -88,7 +88,8 @@ Fifteen obligations, each with the condition that triggers it and the date it ap
   systems the people affected are applicants, who are told under Art. 26(11).
 - **The right to an explanation (Art. 86)** is dated with the high-risk duties. Article 86 sits in a chapter that
   applies from 2 August 2026, but it attaches to decisions based on high-risk Annex III systems, a classification in
-  Chapter III that applies to them from 2 December 2027.
+  Chapter III that applies to them from 2 December 2027. Registering the use of a system (O15, Art. 49(3)) is read the
+  same way: Article 49 is outside the sections that Article 113(c) postpones, but it too attaches to that class.
 - **The in-house attrition model** carries the provider's duties (Art. 16) because the employer puts it into service
   for its own use (Art. 3(3) and (11)); the register does not list the provider's duties one by one.
 - **Systems already on the market (Art. 111(2), as amended by Reg. 2026/1744).** A high-risk system whose type and
