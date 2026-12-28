@@ -2,7 +2,7 @@
 
 What changed in each release. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-28
 
 The browser tool becomes a product: from the list of systems to a plan and its documents.
 
@@ -17,6 +17,9 @@ The browser tool becomes a product: from the list of systems to a plan and its d
 - **Italy's D.lgs. 7 October 2026 n. 179**, in force since 23 October 2026, which the recheck of 3 December had missed:
   a person takes the final decision on employment (art. 41, rule W-IT3), and AI enters the risk assessment (art. 42,
   rule W-IT4). In the register, the workbook, the report, the brief and the notice.
+- **Rechecked at the source on 28 December 2026**: Articles 26, 27, 49, 86, 99, 111 and 113 of the AI Act as amended,
+  Italy's Law 132/2025 art. 11 and D.lgs. 179/2026, and the Commission's list of authorities. No rule, class or date
+  changed. The impact assessment now has every section of the AI Office's draft template of 16 November 2026.
 - Browser tests of the whole path and of both languages; every link of the published site is checked before a deploy.
 
 ### Changed

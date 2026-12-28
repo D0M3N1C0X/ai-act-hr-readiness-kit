@@ -20,7 +20,7 @@ SOURCE_COMMIT = "0bfb9c9"
 SOURCE_SHA256 = "647531fa917a4f74"
 
 ASSESSMENT_DATE = date(2026, 10, 24)
-SOURCES_CHECKED = date(2026, 12, 3)   # last recheck of the whole register in docs/verification.md
+SOURCES_CHECKED = date(2026, 12, 28)   # last recheck at the source; docs/verification.md says which rows
 # The employer of the dry run has four entities; the register knows the rules of nine countries, so the browser tool
 # and the workbook work for an employer anywhere in them.
 ENTITIES = {"IT": "IT · Milan", "PL": "PL · Kraków", "DE": "DE · Munich", "ES": "ES · Barcelona"}
