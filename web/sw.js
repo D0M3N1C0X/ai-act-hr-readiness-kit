@@ -3,7 +3,7 @@
 const CACHE = "ai-act-hr-tool", SCOPE = new URL(self.registration.scope);
 const FILES = ["./", "index.html", "app.css", "app.js", "engine.js", "catalogue.js", "sample.js", "docx.js", "workfile.js", "text.js", "text-docs.js", "law-it.js",
   "ws/systems.js", "ws/result.js", "ws/countries.js", "ws/plan.js", "ws/changes.js", "ws/registers.js", "ws/documents.js", "design/strumenti.css", "design/i18n.js",
-  "design/table.js", "design/xlsx.js", "inputs.json", "fonts/cabin-latin-wght-normal.woff2", "fonts/cabin-latin-ext-wght-normal.woff2", "icon.svg",
+  "design/table.js", "design/values.js", "design/docx.js", "design/workfile.js", "design/xlsx.js", "inputs.json", "fonts/cabin-latin-wght-normal.woff2", "fonts/cabin-latin-ext-wght-normal.woff2", "icon.svg",
   "manifest.webmanifest", "template_ai_systems.csv", "ai_systems.csv"];
 self.addEventListener("install", (e) => {
   self.skipWaiting();

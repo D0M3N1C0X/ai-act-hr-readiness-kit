@@ -21,6 +21,9 @@ The browser tool becomes a product: from the list of systems to a plan and its d
 
 ### Changed
 
+- **Files are read by the same code in every HR tool** ([design/](https://github.com/D0M3N1C0X/d0m3n1c0x.github.io/tree/main/design)): figures, dates, women and men, countries. CI
+  checks that the copy here is the original.
+- A CSV with a quotation mark never closed swallowed the rows after it; it is now refused, with the line. Empty shared texts in an Excel file shifted the ones after them.
 - **A blank answer is no longer read as "No"**: a system with open questions is listed, not classified.
 - The tool no longer keeps the systems in the browser's storage. What an earlier version kept is brought in once.
 - Change control reads systems that are not high-risk, and new ones already under the rules, instead of assuming a
