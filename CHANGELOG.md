@@ -2,6 +2,13 @@
 
 What changed in each release. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- **What an employer owes, and from when**, for [the shared staff list's page](https://d0m3n1c0x.github.io/staff/): `web/calendar.js` gives the
+  duties in force, those of high-risk systems and the national rules that reach an employer of that size.
+
 ## [2.0.0] - 2026-12-28
 
 The browser tool becomes a product: from the list of systems to a plan and its documents.
